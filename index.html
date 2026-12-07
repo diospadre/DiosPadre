@@ -26,10 +26,7 @@
             font-family: 'Georgia', serif;
             background-color: var(--color-fondo);
             color: var(--color-texto);
-            line-height: 1.7;
-            display: flex;
-            flex-direction: column;
-            min-height: 100vh;
+            line-height: 1.6;
         }
 
         /* --- NAVEGACIÓN Y ENCABEZADO --- */
@@ -53,7 +50,6 @@
             align-items: center;
             gap: 12px;
             text-decoration: none;
-            cursor: pointer;
         }
 
         .nav-brand img {
@@ -85,10 +81,9 @@
             font-size: 0.85rem;
             letter-spacing: 0.5px;
             transition: color 0.3s;
-            cursor: pointer;
         }
 
-        .nav-links a:hover, .nav-links a.active-link {
+        .nav-links a:hover {
             color: var(--color-primario-2);
         }
 
@@ -126,6 +121,7 @@
             position: relative;
         }
 
+        /* TARJETA CON 30% DE OPACIDAD BLANCA */
         .hero-card {
             position: relative;
             z-index: 2;
@@ -188,7 +184,6 @@
             max-width: 1100px;
             margin: 3rem auto;
             padding: 0 1.5rem;
-            flex-grow: 1;
         }
 
         .cards-grid {
@@ -259,111 +254,10 @@
             font-weight: bold;
             font-size: 0.85rem;
             transition: background 0.3s;
-            cursor: pointer;
-            border: none;
-            font-family: inherit;
         }
 
         .card-btn:hover {
             background-color: var(--color-primario-1);
-        }
-
-        /* --- VISTAS DE CADA APARTADO (PÁGINAS INTERNAS) --- */
-        .section-view {
-            display: none;
-            flex-grow: 1;
-        }
-
-        .section-view.active {
-            display: block;
-            animation: fadeIn 0.35s ease-in-out;
-        }
-
-        @keyframes fadeIn {
-            from { opacity: 0; }
-            to { opacity: 1; }
-        }
-
-        .section-banner {
-            height: 42vh;
-            min-height: 280px;
-            background-position: center;
-            background-size: cover;
-            background-repeat: no-repeat;
-            position: relative;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            border-bottom: 4px solid var(--color-primario-2);
-        }
-
-        .section-banner::before {
-            content: "";
-            position: absolute;
-            top: 0; left: 0; right: 0; bottom: 0;
-            background: rgba(37, 74, 110, 0.62);
-        }
-
-        .section-banner-content {
-            position: relative;
-            z-index: 2;
-            padding: 1.5rem;
-            max-width: 800px;
-        }
-
-        .section-banner-content h1 {
-            color: #ffffff;
-            font-size: 2.8rem;
-            text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
-            margin-bottom: 0.4rem;
-        }
-
-        .section-banner-content p {
-            color: var(--color-secundario-2);
-            font-size: 1.2rem;
-            font-style: italic;
-            font-weight: bold;
-            text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
-        }
-
-        .article-container {
-            max-width: 850px;
-            margin: 2.5rem auto 4rem auto;
-            background: #ffffff;
-            padding: 2.5rem 3rem;
-            border-radius: 10px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
-            border-top: 4px solid var(--color-primario-1);
-        }
-
-        .article-container p {
-            margin-bottom: 1.5rem;
-            font-size: 1.05rem;
-            color: #333;
-            text-align: justify;
-        }
-
-        .back-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            background-color: var(--color-primario-1);
-            color: #ffffff;
-            text-decoration: none;
-            padding: 0.6rem 1.2rem;
-            border-radius: 6px;
-            font-size: 0.9rem;
-            font-weight: bold;
-            margin-bottom: 2rem;
-            cursor: pointer;
-            border: none;
-            font-family: inherit;
-            transition: background 0.3s;
-        }
-
-        .back-btn:hover {
-            background-color: var(--color-primario-2);
         }
 
         /* --- PIE DE PÁGINA (FOOTER) --- */
@@ -376,7 +270,6 @@
             align-items: center;
             justify-content: space-between;
             gap: 1.5rem;
-            margin-top: auto;
         }
 
         .copyright {
@@ -451,15 +344,6 @@
                 font-size: 1.1rem;
             }
 
-            .section-banner-content h1 {
-                font-size: 2rem;
-            }
-
-            .article-container {
-                margin: 1.5rem 1rem 3rem 1rem;
-                padding: 1.5rem;
-            }
-
             footer {
                 flex-direction: column;
                 text-align: center;
@@ -475,19 +359,19 @@
 
     <!-- MENÚ DE NAVEGACIÓN -->
     <nav>
-        <a onclick="mostrarVista('inicio')" class="nav-brand">
+        <a href="#inicio" class="nav-brand">
             <img src="logo.jpg" alt="Logo Dios Padre">
             <span>Dios Padre</span>
         </a>
 
         <ul class="nav-links">
-            <li><a onclick="mostrarVista('inicio')" id="nav-inicio" class="active-link">Inicio</a></li>
-            <li><a onclick="mostrarVista('revelacion')" id="nav-revelacion">Revelación</a></li>
-            <li><a onclick="mostrarVista('material')" id="nav-material">Material</a></li>
-            <li><a onclick="mostrarVista('oraciones')" id="nav-oraciones">Oraciones</a></li>
-            <li><a onclick="mostrarVista('horas-santas')" id="nav-horas-santas">Horas Santas</a></li>
-            <li><a onclick="mostrarVista('cantos')" id="nav-cantos">Cantos</a></li>
-            <li><a onclick="mostrarVista('rosario')" id="nav-rosario">Rosario</a></li>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#revelacion">Revelación</a></li>
+            <li><a href="#material">Material</a></li>
+            <li><a href="#oraciones">Oraciones</a></li>
+            <li><a href="#horas-santas">Horas Santas</a></li>
+            <li><a href="#cantos">Cantos</a></li>
+            <li><a href="#rosario">Rosario</a></li>
         </ul>
 
         <div class="search-box">
@@ -496,207 +380,93 @@
         </div>
     </nav>
 
-    <!-- ========================================== -->
-    <!-- VISTA PRINCIPAL (INICIO)                   -->
-    <!-- ========================================== -->
-    <main id="vista-inicio" class="section-view active">
-        
-        <!-- PORTADA PARALLAX -->
-        <section class="hero-parallax">
-            <div class="hero-card">
-                <h1>Dios Padre</h1>
-                <p>Teología Básica de Dios Padre</p>
-            </div>
-        </section>
-
-        <!-- VIDEO DE YOUTUBE -->
-        <section class="video-section">
-            <div class="video-container">
-                <iframe src="https://www.youtube.com/embed/irKF5LLVC30" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-            </div>
-        </section>
-
-        <!-- CUADRÍCULA DE TARJETAS DE CONTENIDO -->
-        <div class="main-container">
-            <div class="cards-grid">
-
-                <!-- TARJETA 1: REVELACIÓN -->
-                <div class="card-item">
-                    <img src="revelacion.jpeg" alt="Revelación" class="card-image">
-                    <div class="card-body">
-                        <h3 class="card-title">Revelación</h3>
-                        <div class="card-subtitle">El Padre le habla a sus hijos.</div>
-                        <p class="card-text">El mensaje del Padre fue una revelación privada a una religiosa de nombre Elisabetta Ravasio. Aquí encontrarás su historia.</p>
-                        <button onclick="mostrarVista('revelacion')" class="card-btn">Leer más</button>
-                    </div>
-                </div>
-
-                <!-- TARJETA 2: MATERIAL -->
-                <div class="card-item">
-                    <img src="material.jpeg" alt="Material" class="card-image">
-                    <div class="card-body">
-                        <h3 class="card-title">Material</h3>
-                        <div class="card-subtitle">Recursos e imágenes.</div>
-                        <p class="card-text">Encuentra material gráfico especializado en explicar el significado de la iconografía de la imagen de Dios Padre.</p>
-                        <button onclick="mostrarVista('material')" class="card-btn">Leer más</button>
-                    </div>
-                </div>
-
-                <!-- TARJETA 3: ORACIONES -->
-                <div class="card-item">
-                    <img src="oraciones.jpeg" alt="Oraciones" class="card-image">
-                    <div class="card-body">
-                        <h3 class="card-title">Oraciones</h3>
-                        <div class="card-subtitle">¿Cómo rendirle un culto a Dios Padre?</div>
-                        <p class="card-text">Una manera de mejorar nuestra relación con aquel que nos creó, es por medio de oraciones. Descubre aquí varios formatos: día santo, semana de adoración, novena bíblica, el mes de Dios Padre, entre otros.</p>
-                        <button onclick="mostrarVista('oraciones')" class="card-btn">Leer más</button>
-                    </div>
-                </div>
-
-                <!-- TARJETA 4: HORAS SANTAS -->
-                <div class="card-item">
-                    <img src="horas-santas.jpg" alt="Horas Santas" class="card-image">
-                    <div class="card-body">
-                        <h3 class="card-title">Horas Santas</h3>
-                        <div class="card-subtitle">Adoración y Contemplación</div>
-                        <p class="card-text">Formato exclusivo para Dios Padre</p>
-                        <button onclick="mostrarVista('horas-santas')" class="card-btn">Leer más</button>
-                    </div>
-                </div>
-
-                <!-- TARJETA 5: CANTOS -->
-                <div class="card-item">
-                    <img src="cantos.jpg" alt="Cantos" class="card-image">
-                    <div class="card-body">
-                        <h3 class="card-title">Cantos</h3>
-                        <div class="card-subtitle">Alabanza y Glorificación</div>
-                        <p class="card-text">Una colección exclusiva de cantos de nuestra autoría dedicados a glorificar la primera persona de la Santísima Trinidad.</p>
-                        <button onclick="mostrarVista('cantos')" class="card-btn">Leer más</button>
-                    </div>
-                </div>
-
-                <!-- TARJETA 6: ROSARIO -->
-                <div class="card-item">
-                    <img src="rosario.jpeg" alt="Rosario de Dios Padre" class="card-image">
-                    <div class="card-body">
-                        <h3 class="card-title">Rosario</h3>
-                        <div class="card-subtitle">Guía de Recitación.</div>
-                        <p class="card-text">Descubre paso a paso cómo rezar el Rosario a Dios Padre, sus cinco misterios, las jaculatorias y las letanías con aprobación eclesiástica.</p>
-                        <button onclick="mostrarVista('rosario')" class="card-btn">Leer más</button>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </main>
-
-    <!-- ========================================== -->
-    <!-- VISTA 1: REVELACIÓN                        -->
-    <!-- ========================================== -->
-    <section id="vista-revelacion" class="section-view">
-        <div class="section-banner" style="background-image: url('revelacion.jpeg');">
-            <div class="section-banner-content">
-                <h1>Revelación</h1>
-                <p>El Padre le habla a sus hijos.</p>
-            </div>
-        </div>
-        <div class="article-container">
-            <button onclick="mostrarVista('inicio')" class="back-btn"><i class="fa fa-arrow-left"></i> Volver al Inicio</button>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Nisl tincidunt eget nullam non. Quis hendrerit dolor magna eget est lorem ipsum dolor sit. Volutpat odio facilisis mauris sit amet massa. Commodo odio aenean sed adipiscing diam donec adipiscing tristique. Mi eget mauris pharetra et. Non tellus orci ac auctor augue. Elit at imperdiet dui accumsan sit. Ornare arcu dui vivamus arcu felis. Egestas integer eget aliquet nibh praesent. In hac habitasse platea dictumst quisque sagittis purus. Pulvinar elementum integer enim neque volutpat ac.</p>
-            <p>Senectus et netus et malesuada. Nunc pulvinar sapien et ligula ullamcorper malesuada proin. Neque convallis a cras semper auctor. Libero id faucibus nisl tincidunt eget. Leo a diam sollicitudin tempor id. A lacus vestibulum sed arcu non odio euismod lacinia. In tellus integer feugiat scelerisque. Feugiat in fermentum posuere urna nec tincidunt praesent. Porttitor rhoncus dolor purus non enim praesent elementum facilisis. Nisi scelerisque eu ultrices vitae auctor eu augue ut lectus. Ipsum faucibus vitae aliquet nec ullamcorper sit amet risus. Et malesuada fames ac turpis egestas sed. Sit amet nisl suscipit adipiscing bibendum est ultricies. Arcu ac tortor dignissim convallis aenean et tortor at. Pretium viverra suspendisse potenti nullam ac tortor vitae purus. Eros donec ac odio tempor orci dapibus ultrices. Elementum nibh tellus molestie nunc. Et magnis dis parturient montes nascetur. Est placerat in egestas erat imperdiet. Consequat interdum varius sit amet mattis vulputate enim.</p>
-            <p>Sit amet nulla facilisi morbi tempus. Nulla facilisi cras fermentum odio eu. Etiam erat velit scelerisque in dictum non consectetur a erat. Enim nulla aliquet porttitor lacus luctus accumsan tortor posuere. Ut sem nulla pharetra diam. Fames ac turpis egestas maecenas. Bibendum neque egestas congue quisque egestas diam. Laoreet id donec ultrices tincidunt arcu non sodales neque. Eget felis eget nunc lobortis mattis aliquam faucibus purus. Faucibus interdum posuere lorem ipsum dolor sit.</p>
+    <!-- PORTADA PARALLAX CON ADAPTABILIDAD -->
+    <section id="inicio" class="hero-parallax">
+        <div class="hero-card">
+            <h1>Dios Padre</h1>
+            <p>Teología Básica de Dios Padre</p>
         </div>
     </section>
 
-    <!-- ========================================== -->
-    <!-- VISTA 2: MATERIAL                          -->
-    <!-- ========================================== -->
-    <section id="vista-material" class="section-view">
-        <div class="section-banner" style="background-image: url('material.jpeg');">
-            <div class="section-banner-content">
-                <h1>Material</h1>
-                <p>Recursos e imágenes.</p>
-            </div>
-        </div>
-        <div class="article-container">
-            <button onclick="mostrarVista('inicio')" class="back-btn"><i class="fa fa-arrow-left"></i> Volver al Inicio</button>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Nisl tincidunt eget nullam non. Quis hendrerit dolor magna eget est lorem ipsum dolor sit. Volutpat odio facilisis mauris sit amet massa. Commodo odio aenean sed adipiscing diam donec adipiscing tristique. Mi eget mauris pharetra et. Non tellus orci ac auctor augue. Elit at imperdiet dui accumsan sit. Ornare arcu dui vivamus arcu felis. Egestas integer eget aliquet nibh praesent. In hac habitasse platea dictumst quisque sagittis purus. Pulvinar elementum integer enim neque volutpat ac.</p>
-            <p>Senectus et netus et malesuada. Nunc pulvinar sapien et ligula ullamcorper malesuada proin. Neque convallis a cras semper auctor. Libero id faucibus nisl tincidunt eget. Leo a diam sollicitudin tempor id. A lacus vestibulum sed arcu non odio euismod lacinia. In tellus integer feugiat scelerisque. Feugiat in fermentum posuere urna nec tincidunt praesent. Porttitor rhoncus dolor purus non enim praesent elementum facilisis. Nisi scelerisque eu ultrices vitae auctor eu augue ut lectus. Ipsum faucibus vitae aliquet nec ullamcorper sit amet risus. Et malesuada fames ac turpis egestas sed. Sit amet nisl suscipit adipiscing bibendum est ultricies. Arcu ac tortor dignissim convallis aenean et tortor at. Pretium viverra suspendisse potenti nullam ac tortor vitae purus. Eros donec ac odio tempor orci dapibus ultrices. Elementum nibh tellus molestie nunc. Et magnis dis parturient montes nascetur. Est placerat in egestas erat imperdiet. Consequat interdum varius sit amet mattis vulputate enim.</p>
-            <p>Sit amet nulla facilisi morbi tempus. Nulla facilisi cras fermentum odio eu. Etiam erat velit scelerisque in dictum non consectetur a erat. Enim nulla aliquet porttitor lacus luctus accumsan tortor posuere. Ut sem nulla pharetra diam. Fames ac turpis egestas maecenas. Bibendum neque egestas congue quisque egestas diam. Laoreet id donec ultrices tincidunt arcu non sodales neque. Eget felis eget nunc lobortis mattis aliquam faucibus purus. Faucibus interdum posuere lorem ipsum dolor sit.</p>
+    <!-- VIDEO DE YOUTUBE (REPRODUCCIÓN AL DAR PLAY CON VOLUMEN) -->
+    <section class="video-section">
+        <div class="video-container">
+            <iframe src="https://www.youtube.com/embed/irKF5LLVC30" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
         </div>
     </section>
 
-    <!-- ========================================== -->
-    <!-- VISTA 3: ORACIONES                         -->
-    <!-- ========================================== -->
-    <section id="vista-oraciones" class="section-view">
-        <div class="section-banner" style="background-image: url('oraciones.jpeg');">
-            <div class="section-banner-content">
-                <h1>Oraciones</h1>
-                <p>¿Cómo rendirle un culto a Dios Padre?</p>
-            </div>
-        </div>
-        <div class="article-container">
-            <button onclick="mostrarVista('inicio')" class="back-btn"><i class="fa fa-arrow-left"></i> Volver al Inicio</button>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Nisl tincidunt eget nullam non. Quis hendrerit dolor magna eget est lorem ipsum dolor sit. Volutpat odio facilisis mauris sit amet massa. Commodo odio aenean sed adipiscing diam donec adipiscing tristique. Mi eget mauris pharetra et. Non tellus orci ac auctor augue. Elit at imperdiet dui accumsan sit. Ornare arcu dui vivamus arcu felis. Egestas integer eget aliquet nibh praesent. In hac habitasse platea dictumst quisque sagittis purus. Pulvinar elementum integer enim neque volutpat ac.</p>
-            <p>Senectus et netus et malesuada. Nunc pulvinar sapien et ligula ullamcorper malesuada proin. Neque convallis a cras semper auctor. Libero id faucibus nisl tincidunt eget. Leo a diam sollicitudin tempor id. A lacus vestibulum sed arcu non odio euismod lacinia. In tellus integer feugiat scelerisque. Feugiat in fermentum posuere urna nec tincidunt praesent. Porttitor rhoncus dolor purus non enim praesent elementum facilisis. Nisi scelerisque eu ultrices vitae auctor eu augue ut lectus. Ipsum faucibus vitae aliquet nec ullamcorper sit amet risus. Et malesuada fames ac turpis egestas sed. Sit amet nisl suscipit adipiscing bibendum est ultricies. Arcu ac tortor dignissim convallis aenean et tortor at. Pretium viverra suspendisse potenti nullam ac tortor vitae purus. Eros donec ac odio tempor orci dapibus ultrices. Elementum nibh tellus molestie nunc. Et magnis dis parturient montes nascetur. Est placerat in egestas erat imperdiet. Consequat interdum varius sit amet mattis vulputate enim.</p>
-            <p>Sit amet nulla facilisi morbi tempus. Nulla facilisi cras fermentum odio eu. Etiam erat velit scelerisque in dictum non consectetur a erat. Enim nulla aliquet porttitor lacus luctus accumsan tortor posuere. Ut sem nulla pharetra diam. Fames ac turpis egestas maecenas. Bibendum neque egestas congue quisque egestas diam. Laoreet id donec ultrices tincidunt arcu non sodales neque. Eget felis eget nunc lobortis mattis aliquam faucibus purus. Faucibus interdum posuere lorem ipsum dolor sit.</p>
-        </div>
-    </section>
+    <!-- CUADRÍCULA DE TARJETAS DE CONTENIDO -->
+    <div class="main-container">
+        <div class="cards-grid">
 
-    <!-- ========================================== -->
-    <!-- VISTA 4: HORAS SANTAS                      -->
-    <!-- ========================================== -->
-    <section id="vista-horas-santas" class="section-view">
-        <div class="section-banner" style="background-image: url('horas-santas.jpg');">
-            <div class="section-banner-content">
-                <h1>Horas Santas</h1>
-                <p>Formato exclusivo para Dios Padre</p>
+            <!-- APARTADO 1: REVELACIÓN -->
+            <div id="revelacion" class="card-item">
+                <img src="revelacion.jpeg" alt="Revelación" class="card-image">
+                <div class="card-body">
+                    <h3 class="card-title">Revelación</h3>
+                    <div class="card-subtitle">El Padre le habla a sus hijos.</div>
+                    <p class="card-text">El mensaje del Padre fue una revelación privada a una religiosa de nombre Elisabetta Ravasio. Aquí encontrarás su historia.</p>
+                    <a href="#" class="card-btn">Leer más</a>
+                </div>
             </div>
-        </div>
-        <div class="article-container">
-            <button onclick="mostrarVista('inicio')" class="back-btn"><i class="fa fa-arrow-left"></i> Volver al Inicio</button>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Nisl tincidunt eget nullam non. Quis hendrerit dolor magna eget est lorem ipsum dolor sit. Volutpat odio facilisis mauris sit amet massa. Commodo odio aenean sed adipiscing diam donec adipiscing tristique. Mi eget mauris pharetra et. Non tellus orci ac auctor augue. Elit at imperdiet dui accumsan sit. Ornare arcu dui vivamus arcu felis. Egestas integer eget aliquet nibh praesent. In hac habitasse platea dictumst quisque sagittis purus. Pulvinar elementum integer enim neque volutpat ac.</p>
-            <p>Senectus et netus et malesuada. Nunc pulvinar sapien et ligula ullamcorper malesuada proin. Neque convallis a cras semper auctor. Libero id faucibus nisl tincidunt eget. Leo a diam sollicitudin tempor id. A lacus vestibulum sed arcu non odio euismod lacinia. In tellus integer feugiat scelerisque. Feugiat in fermentum posuere urna nec tincidunt praesent. Porttitor rhoncus dolor purus non enim praesent elementum facilisis. Nisi scelerisque eu ultrices vitae auctor eu augue ut lectus. Ipsum faucibus vitae aliquet nec ullamcorper sit amet risus. Et malesuada fames ac turpis egestas sed. Sit amet nisl suscipit adipiscing bibendum est ultricies. Arcu ac tortor dignissim convallis aenean et tortor at. Pretium viverra suspendisse potenti nullam ac tortor vitae purus. Eros donec ac odio tempor orci dapibus ultrices. Elementum nibh tellus molestie nunc. Et magnis dis parturient montes nascetur. Est placerat in egestas erat imperdiet. Consequat interdum varius sit amet mattis vulputate enim.</p>
-            <p>Sit amet nulla facilisi morbi tempus. Nulla facilisi cras fermentum odio eu. Etiam erat velit scelerisque in dictum non consectetur a erat. Enim nulla aliquet porttitor lacus luctus accumsan tortor posuere. Ut sem nulla pharetra diam. Fames ac turpis egestas maecenas. Bibendum neque egestas congue quisque egestas diam. Laoreet id donec ultrices tincidunt arcu non sodales neque. Eget felis eget nunc lobortis mattis aliquam faucibus purus. Faucibus interdum posuere lorem ipsum dolor sit.</p>
-        </div>
-    </section>
 
-    <!-- ========================================== -->
-    <!-- VISTA 5: CANTOS                            -->
-    <!-- ========================================== -->
-    <section id="vista-cantos" class="section-view">
-        <div class="section-banner" style="background-image: url('cantos.jpg');">
-            <div class="section-banner-content">
-                <h1>Cantos</h1>
-                <p>Alabanza y Glorificación</p>
+            <!-- APARTADO 2: MATERIAL -->
+            <div id="material" class="card-item">
+                <img src="material.jpeg" alt="Material" class="card-image">
+                <div class="card-body">
+                    <h3 class="card-title">Material</h3>
+                    <div class="card-subtitle">Recursos e imágenes.</div>
+                    <p class="card-text">Encuentra material gráfico especializado en explicar el significado de la iconografía de la imagen de Dios Padre.</p>
+                    <a href="#" class="card-btn">Leer más</a>
+                </div>
             </div>
-        </div>
-        <div class="article-container">
-            <button onclick="mostrarVista('inicio')" class="back-btn"><i class="fa fa-arrow-left"></i> Volver al Inicio</button>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Nisl tincidunt eget nullam non. Quis hendrerit dolor magna eget est lorem ipsum dolor sit. Volutpat odio facilisis mauris sit amet massa. Commodo odio aenean sed adipiscing diam donec adipiscing tristique. Mi eget mauris pharetra et. Non tellus orci ac auctor augue. Elit at imperdiet dui accumsan sit. Ornare arcu dui vivamus arcu felis. Egestas integer eget aliquet nibh praesent. In hac habitasse platea dictumst quisque sagittis purus. Pulvinar elementum integer enim neque volutpat ac.</p>
-            <p>Senectus et netus et malesuada. Nunc pulvinar sapien et ligula ullamcorper malesuada proin. Neque convallis a cras semper auctor. Libero id faucibus nisl tincidunt eget. Leo a diam sollicitudin tempor id. A lacus vestibulum sed arcu non odio euismod lacinia. In tellus integer feugiat scelerisque. Feugiat in fermentum posuere urna nec tincidunt praesent. Porttitor rhoncus dolor purus non enim praesent elementum facilisis. Nisi scelerisque eu ultrices vitae auctor eu augue ut lectus. Ipsum faucibus vitae aliquet nec ullamcorper sit amet risus. Et malesuada fames ac turpis egestas sed. Sit amet nisl suscipit adipiscing bibendum est ultricies. Arcu ac tortor dignissim convallis aenean et tortor at. Pretium viverra suspendisse potenti nullam ac tortor vitae purus. Eros donec ac odio tempor orci dapibus ultrices. Elementum nibh tellus molestie nunc. Et magnis dis parturient montes nascetur. Est placerat in egestas erat imperdiet. Consequat interdum varius sit amet mattis vulputate enim.</p>
-            <p>Sit amet nulla facilisi morbi tempus. Nulla facilisi cras fermentum odio eu. Etiam erat velit scelerisque in dictum non consectetur a erat. Enim nulla aliquet porttitor lacus luctus accumsan tortor posuere. Ut sem nulla pharetra diam. Fames ac turpis egestas maecenas. Bibendum neque egestas congue quisque egestas diam. Laoreet id donec ultrices tincidunt arcu non sodales neque. Eget felis eget nunc lobortis mattis aliquam faucibus purus. Faucibus interdum posuere lorem ipsum dolor sit.</p>
-        </div>
-    </section>
 
-    <!-- ========================================== -->
-    <!-- VISTA 6: ROSARIO                           -->
-    <!-- ========================================== -->
-    <section id="vista-rosario" class="section-view">
-        <div class="section-banner" style="background-image: url('rosario.jpeg');">
-            <div class="section-banner-content">
-                <h1>Rosario</h1>
-                <p>Guía de Recitación.</p>
+            <!-- APARTADO 3: ORACIONES -->
+            <div id="oraciones" class="card-item">
+                <img src="oraciones.jpeg" alt="Oraciones" class="card-image">
+                <div class="card-body">
+                    <h3 class="card-title">Oraciones</h3>
+                    <div class="card-subtitle">¿Cómo rendirle un culto a Dios Padre?</div>
+                    <p class="card-text">Una manera de mejorar nuestra relación con aquel que nos creó, es por medio de oraciones. Descubre aquí varios formatos: día santo, semana de adoración, novena bíblica, el mes de Dios Padre, entre otros.</p>
+                    <a href="#" class="card-btn">Leer más</a>
+                </div>
             </div>
+
+            <!-- APARTADO 4: HORAS SANTAS -->
+            <div id="horas-santas" class="card-item">
+                <img src="horas-santas.jpg" alt="Horas Santas" class="card-image">
+                <div class="card-body">
+                    <h3 class="card-title">Horas Santas</h3>
+                    <div class="card-subtitle">Adoración y Contemplación</div>
+                    <p class="card-text">Formato exclusivo para Dios Padre</p>
+                    <a href="#" class="card-btn">Leer más</a>
+                </div>
+            </div>
+
+            <!-- APARTADO 5: CANTOS -->
+            <div id="cantos" class="card-item">
+                <img src="cantos.jpg" alt="Cantos" class="card-image">
+                <div class="card-body">
+                    <h3 class="card-title">Cantos</h3>
+                    <div class="card-subtitle">Alabanza y Glorificación</div>
+                    <p class="card-text">Una colección exclusiva de cantos de nuestra autoría dedicados a glorificar la primera persona de la Santísima Trinidad.</p>
+                    <a href="#" class="card-btn">Leer más</a>
+                </div>
+            </div>
+
+            <!-- APARTADO 6: ROSARIO -->
+            <div id="rosario" class="card-item">
+                <img src="rosario.jpeg" alt="Rosario de Dios Padre" class="card-image">
+                <div class="card-body">
+                    <h3 class="card-title">Rosario</h3>
+                    <div class="card-subtitle">Guía de Recitación.</div>
+                    <p class="card-text">Descubre paso a paso cómo rezar el Rosario a Dios Padre, sus cinco misterios, las jaculatorias y las letanías con aprobación eclesiástica.</p>
+                    <a href="#" class="card-btn">Leer más</a>
+                </div>
+            </div>
+
         </div>
-        <div class="article-container">
-            <button onclick="mostrarVista('inicio')" class="back-btn"><i class="fa fa-arrow-left"></i> Volver al Inicio</button>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Nisl tincidunt eget nullam non. Quis hendrerit dolor magna eget est lorem ipsum dolor sit. Volutpat odio facilisis mauris sit amet massa. Commodo odio aenean sed adipiscing diam donec adipiscing tristique. Mi eget mauris pharetra et. Non tellus orci ac auctor augue. Elit at imperdiet dui accumsan sit. Ornare arcu dui vivamus arcu felis. Egestas integer eget aliquet nibh praesent. In hac habitasse platea dictumst quisque sagittis purus. Pulvinar elementum integer enim neque volutpat ac.</p>
-            <p>Senectus et netus et malesuada. Nunc pulvinar sapien et ligula ullamcorper malesuada proin. Neque convallis a cras semper auctor. Libero id faucibus nisl tincidunt eget. Leo a diam sollicitudin tempor id. A lacus vestibulum sed arcu non odio euismod lacinia. In tellus integer feugiat scelerisque. Feugiat in fermentum posuere urna nec tincidunt praesent. Porttitor rhoncus dolor purus non enim praesent elementum facilisis. Nisi scelerisque eu ultrices vitae auctor eu augue ut lectus. Ipsum faucibus vitae aliquet nec ullamcorper sit amet risus. Et malesuada fames ac turpis egestas sed. Sit amet nisl suscipit adipiscing bibendum est ultricies. Arcu ac tortor dignissim convallis aenean et tortor at. Pretium viverra suspendisse potenti nullam ac tortor vitae purus. Eros donec ac odio tempor orci dapibus ultrices. Elementum nibh tellus molestie nunc. Et magnis dis parturient montes nascetur. Est placerat in egestas erat imperdiet. Consequat interdum varius sit amet mattis vulputate enim.</p>
-            <p>Sit amet nulla facilisi morbi tempus. Nulla facilisi cras fermentum odio eu. Etiam erat velit scelerisque in dictum non consectetur a erat. Enim nulla aliquet porttitor lacus luctus accumsan tortor posuere. Ut sem nulla pharetra diam. Fames ac turpis egestas maecenas. Bibendum neque egestas congue quisque egestas diam. Laoreet id donec ultrices tincidunt arcu non sodales neque. Eget felis eget nunc lobortis mattis aliquam faucibus purus. Faucibus interdum posuere lorem ipsum dolor sit.</p>
-        </div>
-    </section>
+    </div>
 
     <!-- PIE DE PÁGINA (FOOTER) -->
     <footer>
@@ -714,33 +484,6 @@
             </a>
         </div>
     </footer>
-
-    <!-- SCRIPT PARA CAMBIAR ENTRE APARTADOS -->
-    <script>
-        function mostrarVista(seccion) {
-            // Ocultar todas las vistas
-            const vistas = document.querySelectorAll('.section-view');
-            vistas.forEach(vista => vista.classList.remove('active'));
-
-            // Mostrar la vista seleccionada
-            const vistaActiva = document.getElementById('vista-' + seccion);
-            if (vistaActiva) {
-                vistaActiva.classList.add('active');
-            }
-
-            // Actualizar estado activo en el menú superior
-            const enlaces = document.querySelectorAll('.nav-links a');
-            enlaces.forEach(enlace => enlace.classList.remove('active-link'));
-            
-            const enlaceActivo = document.getElementById('nav-' + seccion);
-            if (enlaceActivo) {
-                enlaceActivo.classList.add('active-link');
-            }
-
-            // Subir al inicio de la pantalla suavemente
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        }
-    </script>
 
 </body>
 </html>
