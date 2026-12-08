@@ -4,7 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dios Padre - Teología Básica de Dios Padre</title>
-    <!-- Iconos para búsqueda, impresora y redes sociales -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         :root {
@@ -80,7 +79,7 @@
         .nav-links a {
             text-decoration: none;
             color: var(--color-primario-1);
-            font-weight: 600;
+            font-weight: 700;
             text-transform: uppercase;
             font-size: 0.85rem;
             letter-spacing: 0.5px;
@@ -378,6 +377,7 @@
             margin: 0 auto;
         }
 
+        /* Pestañas estilo carpeta */
         .tabs-header {
             display: flex;
             flex-wrap: wrap;
@@ -414,6 +414,7 @@
             z-index: 2;
         }
 
+        /* Contenedor de la pestaña activa */
         .tab-body-panel {
             background-color: #ffffff;
             border: 2px solid var(--color-secundario-1);
@@ -431,36 +432,38 @@
             animation: fadeIn 0.3s ease-in-out;
         }
 
+        /* Introducción limpia sin recuadro */
         .intro-plain {
-            margin-bottom: 1.5rem;
-            padding: 0 0.3rem;
+            margin-bottom: 1.4rem;
+            padding: 0 0.2rem;
         }
 
         .intro-plain p {
             color: #2b2b2b;
-            font-size: 0.94rem;
-            line-height: 1.7;
-            margin-bottom: 0.95rem;
+            font-size: 0.93rem;
+            line-height: 1.68;
+            margin-bottom: 0.9rem;
             text-align: justify;
         }
 
+        /* Índice interactivo de oraciones */
         .prayer-index {
             list-style: none;
-            margin: 1.2rem 0 2.4rem 0;
-            padding: 1.1rem 1.5rem;
+            margin: 1rem 0 2.3rem 0;
+            padding: 1rem 1.4rem;
             background-color: #f4f8fc;
             border-left: 4px solid var(--color-primario-2);
             border-radius: 8px;
             display: flex;
             flex-direction: column;
-            gap: 0.55rem;
+            gap: 0.5rem;
         }
 
         .prayer-index li a {
             color: var(--color-primario-1);
             text-decoration: none;
             font-weight: bold;
-            font-size: 0.9rem;
+            font-size: 0.89rem;
             letter-spacing: 0.4px;
             display: inline-flex;
             align-items: center;
@@ -479,16 +482,17 @@
             transform: translateX(4px);
         }
 
+        /* Lista vertical de recuadros ovalados para cada oración */
         .prayers-stack {
             display: flex;
             flex-direction: column;
-            gap: 1.6rem;
+            gap: 1.5rem;
         }
 
         .prayer-oval-card {
-            background: rgba(248, 250, 252, 0.92);
+            background: rgba(247, 250, 253, 0.90);
             border-radius: 30px;
-            padding: 1.8rem 2.3rem;
+            padding: 1.75rem 2.2rem;
             box-shadow: 0 4px 14px rgba(37, 74, 110, 0.08);
             border: 1px solid rgba(167, 128, 45, 0.38);
             scroll-margin-top: 90px;
@@ -508,28 +512,29 @@
             gap: 1rem;
             border-bottom: 2px solid var(--color-secundario-2);
             padding-bottom: 0.45rem;
-            margin-bottom: 1rem;
+            margin-bottom: 0.95rem;
         }
 
         .prayer-card-header h2 {
             color: var(--color-primario-2);
-            font-size: 1.25rem;
+            font-size: 1.2rem;
             letter-spacing: 0.5px;
             margin: 0;
         }
 
+        /* Botón ícono de impresora / PDF */
         .print-pdf-btn {
             background-color: #ffffff;
             color: var(--color-primario-1);
             border: 1.5px solid var(--color-secundario-1);
             border-radius: 50%;
-            width: 38px;
-            height: 38px;
-            min-width: 38px;
+            width: 36px;
+            height: 36px;
+            min-width: 36px;
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            font-size: 1rem;
+            font-size: 0.95rem;
             cursor: pointer;
             transition: all 0.25s ease;
             box-shadow: 0 2px 5px rgba(0,0,0,0.06);
@@ -544,8 +549,8 @@
 
         .prayer-oval-card p {
             color: #262626;
-            font-size: 0.94rem;
-            line-height: 1.72;
+            font-size: 0.92rem;
+            line-height: 1.7;
             margin-bottom: 0.85rem;
             text-align: justify;
         }
@@ -610,7 +615,7 @@
             color: var(--color-primario-2);
         }
 
-        /* --- CONTENEDOR EXCLUSIVO PARA IMPRESIÓN / PDF --- */
+        /* --- HOJA EXCLUSIVA PARA IMPRESIÓN / PDF --- */
         #print-pdf-sheet {
             display: none;
         }
@@ -640,7 +645,7 @@
             }
 
             .pdf-top-header {
-                margin-bottom: 0.6rem;
+                margin-bottom: 0.5rem;
             }
 
             .pdf-site-title {
@@ -658,7 +663,7 @@
             }
 
             .pdf-emblem-wrap {
-                margin: 0.5rem auto 0.9rem auto;
+                margin: 0.4rem auto 0.8rem auto;
             }
 
             .pdf-emblem-wrap img {
@@ -673,7 +678,7 @@
                 flex-direction: column;
                 justify-content: center;
                 text-align: left;
-                padding: 0.5rem 0;
+                padding: 0.4rem 0;
             }
 
             .pdf-prayer-title {
@@ -681,17 +686,17 @@
                 font-size: 15pt;
                 font-weight: bold;
                 text-align: center;
-                margin-bottom: 0.9rem;
+                margin-bottom: 0.85rem;
                 border-bottom: 1.5px solid #F4D489;
                 padding-bottom: 0.35rem;
                 text-transform: uppercase;
             }
 
             .pdf-prayer-body p {
-                font-size: 11.2pt;
-                line-height: 1.62;
+                font-size: 11pt;
+                line-height: 1.6;
                 color: #1a1a1a;
-                margin-bottom: 0.75rem;
+                margin-bottom: 0.7rem;
                 text-align: justify;
             }
 
@@ -702,8 +707,8 @@
 
             .pdf-bottom-footer {
                 border-top: 1.5px solid #254A6E;
-                padding-top: 0.65rem;
-                margin-top: 1rem;
+                padding-top: 0.6rem;
+                margin-top: 0.9rem;
                 font-size: 9.5pt;
                 color: #254A6E;
             }
@@ -780,7 +785,7 @@
             }
 
             .prayer-card-header h2 {
-                font-size: 1.12rem;
+                font-size: 1.1rem;
             }
 
             footer {
@@ -796,7 +801,7 @@
 </head>
 <body>
 
-    <!-- MENÚ DE NAVEGACIÓN -->
+    <!-- MENÚ DE NAVEGACIÓN CON LOS 7 APARTADOS -->
     <nav>
         <a onclick="mostrarVista('inicio')" class="nav-brand">
             <img src="logo.jpg" alt="Logo Dios Padre">
@@ -824,7 +829,7 @@
     <!-- ========================================== -->
     <main id="vista-inicio" class="section-view active">
         
-        <!-- PORTADA PARALLAX CON GIF -->
+        <!-- PORTADA CON GIF -->
         <section class="hero-parallax">
             <div class="hero-card">
                 <h1>Dios Padre</h1>
@@ -839,7 +844,7 @@
             </div>
         </section>
 
-        <!-- CUADRÍCULA DE TARJETAS DE CONTENIDO -->
+        <!-- CUADRÍCULA DE LAS 6 TARJETAS -->
         <div class="main-container">
             <div class="cards-grid">
 
@@ -861,4 +866,30 @@
                         <h3 class="card-title">Material</h3>
                         <div class="card-subtitle">Recursos e imágenes.</div>
                         <p class="card-text">Encuentra material gráfico especializado en explicar el significado de la iconografía de la imagen de Dios Padre.</p>
-                        <button onclick="mostrarVista('
+                        <button onclick="mostrarVista('material')" class="card-btn">Leer más</button>
+                    </div>
+                </div>
+
+                <!-- TARJETA 3: ORACIONES -->
+                <div class="card-item">
+                    <img src="oraciones.jpeg" alt="Oraciones" class="card-image">
+                    <div class="card-body">
+                        <h3 class="card-title">Oraciones</h3>
+                        <div class="card-subtitle">¿Cómo rendirle un culto a Dios Padre?</div>
+                        <p class="card-text">Una manera de mejorar nuestra relación con aquel que nos creó, es por medio de oraciones. Descubre aquí varios formatos: día santo, semana de adoración, novena bíblica, el mes de Dios Padre, entre otros.</p>
+                        <button onclick="mostrarVista('oraciones')" class="card-btn">Leer más</button>
+                    </div>
+                </div>
+
+                <!-- TARJETA 4: HORAS SANTAS -->
+                <div class="card-item">
+                    <img src="horas-santas.jpg" alt="Horas Santas" class="card-image">
+                    <div class="card-body">
+                        <h3 class="card-title">Horas Santas</h3>
+                        <div class="card-subtitle">Adoración y Contemplación</div>
+                        <p class="card-text">Formato exclusivo para Dios Padre</p>
+                        <button onclick="mostrarVista('horas-santas')" class="card-btn">Leer más</button>
+                    </div>
+                </div>
+
+                <!-- TARJETA 5: CANTOS -->
