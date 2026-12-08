@@ -1585,4 +1585,230 @@ Unamos nuestra voz a los cantares del coro celestial;
                                     <span class="rol-todos">Todos:</span> Marana Tha "Ven, Señor Jesús".</p>
 
                                     <p><span class="rol-guia">Guía:</span> Como en los días de Noé, así será la venida del Hijo del hombre. Porque como en los días que precedieron al diluvio, comían, bebían, tomaban mujer o marido, hasta el día en que entró Noé en el arca, y no se dieron cuenta hasta que vino el diluvio y los arrastró a todos, así será también la venida del Hijo del hombre. (Mt 24,37-39)<br>
-                                    <span class
+                                    <span class="rol-todos">Todos:</span> Marana Tha "Ven, Señor Jesús".</p>
+
+                                    <p><span class="rol-guia">Guía:</span> Por eso, también vosotros estad preparados, porque en el momento que no penséis, vendrá el Hijo del hombre. (Mt 24,44)<br>
+                                    <span class="rol-todos">Todos:</span> Marana Tha "Ven, Señor Jesús".</p>
+
+                                    <p><span class="rol-guia">Guía:</span> Y entonces verán al Hijo del hombre que viene entre nubes con gran poder y gloria; entonces enviará a los ángeles y reunirá de los cuatro vientos a sus elegidos, desde el extremo de la tierra hasta el extremo del cielo. (Mc 13,26-27)<br>
+                                    <span class="rol-todos">Todos:</span> Marana Tha "Ven, Señor Jesús".</p>
+
+                                    <p><span class="rol-guia">Guía:</span> Y entonces verán venir al Hijo del hombre en una nube con gran poder y gloria. (Lc 21,27)<br>
+                                    <span class="rol-todos">Todos:</span> Dios Padre todopoderoso, que tu presencia brille en lo alto y nos ilumine como lo ha hecho desde siempre, envía la luz de tu hijo Jesús por segunda vez, para que así venga tu reino y podamos cantarte en la eternidad: Santo, Santo, Santo, Señor, Dios Todopoderoso, "Aquel que era, que es y que va a venir". Amén. (Ap 4,8)</p>
+
+                                    <p class="nota-liturgica">Para terminar esta Hora Santa oremos la oración que Jesús nos ha enseñado: Padre nuestro...<br>
+                                    Bendición con el Santísimo y reserva.<br>
+                                    Canto final: Padre de misericordia (Adviento).</p>
+                                </div>
+                            </article>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- VISTA 5: CANTOS                            -->
+    <!-- ========================================== -->
+    <section id="vista-cantos" class="section-view">
+        <div class="section-banner" style="background-image: url('cantos.jpg');">
+            <div class="section-banner-content">
+                <h1>Cantos</h1>
+                <p>Alabanza y Glorificación</p>
+            </div>
+        </div>
+        <div class="article-container">
+            <button onclick="mostrarVista('inicio')" class="back-btn"><i class="fa fa-arrow-left"></i> Volver al Inicio</button>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- VISTA 6: ROSARIO                           -->
+    <!-- ========================================== -->
+    <section id="vista-rosario" class="section-view">
+        <div class="section-banner" style="background-image: url('rosario.jpeg');">
+            <div class="section-banner-content">
+                <h1>Rosario</h1>
+                <p>Guía de Recitación.</p>
+            </div>
+        </div>
+        <div class="article-container">
+            <button onclick="mostrarVista('inicio')" class="back-btn"><i class="fa fa-arrow-left"></i> Volver al Inicio</button>
+        </div>
+    </section>
+
+    <!-- HOJA EXCLUSIVA DE IMPRESIÓN / PDF (PARA ORACIONES INDIVIDUALES) -->
+    <div id="print-pdf-sheet">
+        <div class="pdf-top-header">
+            <div class="pdf-site-title">DIOS PADRE</div>
+            <div id="pdf-subtitulo-seccion" class="pdf-site-subtitle">Teología Básica de Dios Padre</div>
+        </div>
+
+        <div class="pdf-emblem-wrap">
+            <img src="logo.jpg" alt="Dios Padre">
+        </div>
+
+        <div class="pdf-prayer-main">
+            <div id="pdf-titulo-oracion" class="pdf-prayer-title"></div>
+            <div id="pdf-cuerpo-oracion" class="pdf-prayer-body"></div>
+        </div>
+
+        <div class="pdf-bottom-footer">
+            <div class="pdf-socials">
+                <span><i class="fab fa-youtube"></i> YouTube: Dios Padre (@diospadre-soy-yo)</span>
+                <span><i class="fab fa-facebook"></i> Facebook: Dios Padre</span>
+            </div>
+            <div class="pdf-url">https://diospadre.github.io/DiosPadre/</div>
+        </div>
+    </div>
+
+    <!-- PIE DE PÁGINA (FOOTER) -->
+    <footer>
+        <div class="copyright">
+            © 2026. Dios Padre.
+        </div>
+
+        <div class="social-container">
+            <span>Síguenos en:</span>
+            <a href="https://youtube.com/@diospadre-soy-yo?si=RmNq2xoDpDnk9uEl" target="_blank" class="social-link">
+                <i class="fab fa-youtube"></i> Dios Padre
+            </a>
+            <a href="https://www.facebook.com/share/19pRTYAUc1/" target="_blank" class="social-link">
+                <i class="fab fa-facebook"></i> Dios Padre
+            </a>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script>
+        function mostrarVista(seccion) {
+            const vistas = document.querySelectorAll('.section-view');
+            vistas.forEach(vista => vista.classList.remove('active'));
+
+            const vistaActiva = document.getElementById('vista-' + seccion);
+            if (vistaActiva) {
+                vistaActiva.classList.add('active');
+            }
+
+            const enlaces = document.querySelectorAll('.nav-links a');
+            enlaces.forEach(enlace => enlace.classList.remove('active-link'));
+            
+            const enlaceActivo = document.getElementById('nav-' + seccion);
+            if (enlaceActivo) {
+                enlaceActivo.classList.add('active-link');
+            }
+
+            /* Compactar el menú cuando se entra a cualquier apartado fuera de Inicio */
+            const nav = document.getElementById('main-nav');
+            if (nav) {
+                nav.classList.remove('menu-open');
+                if (seccion === 'inicio') {
+                    nav.classList.remove('nav-compact');
+                } else {
+                    nav.classList.add('nav-compact');
+                }
+            }
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function toggleMenuCompacto() {
+            const nav = document.getElementById('main-nav');
+            if (nav) {
+                nav.classList.toggle('menu-open');
+            }
+        }
+
+        function cambiarPestana(evento, idSeccion, idPestana) {
+            const contenidos = document.querySelectorAll('#' + idSeccion + ' .tab-content');
+            contenidos.forEach(c => c.classList.remove('active'));
+
+            const botones = document.querySelectorAll('#' + idSeccion + ' .tab-btn');
+            botones.forEach(b => b.classList.remove('active'));
+
+            const pestanaActiva = document.getElementById(idPestana);
+            if (pestanaActiva) {
+                pestanaActiva.classList.add('active');
+            }
+            evento.currentTarget.classList.add('active');
+        }
+
+        function irAElemento(idElemento) {
+            const elemento = document.getElementById(idElemento);
+            if (elemento) {
+                elemento.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
+        /* --- MENÚ NATIVO DE COMPARTIR ORACIÓN INDIVIDUAL --- */
+        async function compartirTarjeta(idTarjeta, categoria) {
+            const tarjeta = document.getElementById(idTarjeta);
+            if (!tarjeta) return;
+
+            const titulo = tarjeta.querySelector('h2').innerText;
+            const texto = tarjeta.querySelector('.prayer-body-content').innerText.trim();
+            const urlPagina = "https://diospadre.github.io/DiosPadre/";
+            const mensajeCompleto = `${titulo} (${categoria}) — Dios Padre\n\n${texto}\n\nVisita nuestra página: ${urlPagina}`;
+
+            if (navigator.share) {
+                try {
+                    await navigator.share({
+                        title: `${titulo} - Dios Padre`,
+                        text: mensajeCompleto,
+                        url: urlPagina
+                    });
+                } catch (err) {
+                    // El usuario canceló el menú
+                }
+            } else if (navigator.clipboard) {
+                await navigator.clipboard.writeText(mensajeCompleto);
+                alert("¡Oración copiada al portapapeles! Ya puedes pegarla y compartirla donde desees.");
+            }
+        }
+
+        /* --- GUARDAR ORACIÓN INDIVIDUAL COMO PDF --- */
+        function guardarTarjetaPDF(idTarjeta, categoria) {
+            const tarjeta = document.getElementById(idTarjeta);
+            if (!tarjeta) return;
+
+            const titulo = tarjeta.querySelector('h2').innerText;
+            const cuerpoHTML = tarjeta.querySelector('.prayer-body-content').innerHTML;
+
+            document.getElementById('pdf-subtitulo-seccion').innerText = "Teología Básica de Dios Padre — " + categoria;
+            document.getElementById('pdf-titulo-oracion').innerText = titulo;
+            document.getElementById('pdf-cuerpo-oracion').innerHTML = cuerpoHTML;
+
+            const tituloOriginal = document.title;
+            document.title = titulo + " - Dios Padre";
+            window.print();
+            document.title = tituloOriginal;
+        }
+
+        /* --- COMPARTIR HORA SANTA (PDF ORIGINAL) --- */
+        async function compartirHoraSantaPDF(tituloHoraSanta, archivoPDF) {
+            const urlBase = "https://diospadre.github.io/DiosPadre/";
+            const urlPDF = urlBase + archivoPDF;
+            const mensaje = `${tituloHoraSanta} — Dios Padre\n\nDescarga o lee la Hora Santa completa aquí: ${urlPDF}`;
+
+            if (navigator.share) {
+                try {
+                    await navigator.share({
+                        title: `${tituloHoraSanta} - Dios Padre`,
+                        text: mensaje,
+                        url: urlPDF
+                    });
+                } catch (err) {
+                    // El usuario canceló el menú
+                }
+            } else if (navigator.clipboard) {
+                await navigator.clipboard.writeText(mensaje);
+                alert("¡Enlace de la Hora Santa copiado al portapapeles!");
+            }
+        }
+    </script>
+
+</body>
+</html>
