@@ -653,4 +653,1321 @@
 
         .nota-liturgica {
             font-style: italic;
-            color
+            color: #555555 !important;
+            background-color: #f4f8fc;
+            padding: 0.55rem 0.9rem;
+            border-left: 3px solid var(--color-secundario-1);
+            border-radius: 6px;
+        }
+
+        .hora-santa-toolbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+            background-color: #f4f8fc;
+            border: 1px solid var(--color-secundario-1);
+            border-radius: 12px;
+            padding: 0.85rem 1.2rem;
+            margin-bottom: 1.3rem;
+        }
+
+        .hora-santa-toolbar span {
+            color: var(--color-primario-1);
+            font-weight: bold;
+            font-size: 0.92rem;
+        }
+
+        .btn-hora-completa {
+            background-color: var(--color-primario-1);
+            color: #ffffff;
+            border: none;
+            border-radius: 20px;
+            padding: 0.45rem 1rem;
+            font-family: 'Georgia', serif;
+            font-size: 0.82rem;
+            font-weight: bold;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: background 0.25s;
+        }
+
+        .btn-hora-completa:hover {
+            background-color: var(--color-primario-2);
+        }
+
+        /* --- PIE DE PÁGINA (FOOTER) --- */
+        footer {
+            background-color: #ffffff;
+            border-top: 1px solid #e0e0e0;
+            padding: 2rem 1.5rem;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1.5rem;
+            margin-top: auto;
+        }
+
+        .copyright {
+            font-size: 0.9rem;
+            color: #333;
+            font-weight: bold;
+        }
+
+        .social-container {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .social-container span {
+            font-weight: bold;
+            color: var(--color-primario-1);
+            font-size: 0.95rem;
+        }
+
+        .social-link {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            color: #000000;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.95rem;
+            transition: color 0.2s;
+        }
+
+        .social-link i {
+            font-size: 1.5rem;
+        }
+
+        .social-link:hover {
+            color: var(--color-primario-2);
+        }
+
+        /* --- HOJA EXCLUSIVA PARA IMPRESIÓN / PDF --- */
+        #print-pdf-sheet {
+            display: none;
+        }
+
+        @media print {
+            @page {
+                size: letter portrait;
+                margin: 0.85cm 1.1cm;
+            }
+
+            html, body {
+                width: 100% !important;
+                height: auto !important;
+                margin: 0 !important;
+                padding: 0 !important;
+                background: #ffffff !important;
+                color: #000000 !important;
+            }
+
+            nav, main, section, footer {
+                display: none !important;
+            }
+
+            #print-pdf-sheet {
+                display: block !important;
+                width: 100% !important;
+                text-align: center;
+                font-family: 'Georgia', serif;
+            }
+
+            .pdf-top-header {
+                margin-bottom: 0.25rem;
+            }
+
+            .pdf-site-title {
+                color: #A7802D;
+                font-size: 18pt;
+                font-weight: bold;
+                letter-spacing: 1px;
+                text-transform: uppercase;
+                line-height: 1.15;
+            }
+
+            .pdf-site-subtitle {
+                color: #254A6E;
+                font-size: 10pt;
+                font-style: italic;
+            }
+
+            .pdf-emblem-wrap {
+                margin: 0.35rem auto 0.45rem auto;
+            }
+
+            .pdf-emblem-wrap img {
+                width: 120px;
+                height: 120px;
+                object-fit: contain;
+            }
+
+            .pdf-prayer-main {
+                width: 100%;
+                text-align: left;
+                padding: 0.2rem 0;
+            }
+
+            .pdf-prayer-title {
+                color: #A7802D;
+                font-size: 14.5pt;
+                font-weight: bold;
+                text-align: center;
+                margin-bottom: 0.55rem;
+                border-bottom: 1.5px solid #F4D489;
+                padding-bottom: 0.25rem;
+                text-transform: uppercase;
+            }
+
+            .pdf-prayer-body p {
+                font-size: 11.5pt;
+                line-height: 1.48;
+                color: #111111;
+                margin-bottom: 0.55rem;
+                text-align: justify;
+            }
+
+            .pdf-prayer-body .prayer-verse {
+                white-space: pre-line;
+                text-align: left;
+                font-size: 11.2pt;
+                line-height: 1.42;
+            }
+
+            .pdf-prayer-body .subtitulo-seccion {
+                color: #254A6E;
+                font-weight: bold;
+                font-size: 11.5pt;
+                margin-top: 0.8rem;
+                margin-bottom: 0.35rem;
+            }
+
+            .pdf-prayer-body .rol-guia {
+                color: #254A6E;
+                font-weight: bold;
+            }
+
+            .pdf-prayer-body .rol-todos {
+                color: #A7802D;
+                font-weight: bold;
+            }
+
+            .pdf-bottom-footer {
+                border-top: 1.5px solid #254A6E;
+                padding-top: 0.4rem;
+                margin-top: 0.65rem;
+                font-size: 9pt;
+                color: #254A6E;
+            }
+
+            .pdf-bottom-footer .pdf-socials {
+                display: flex;
+                justify-content: center;
+                gap: 20px;
+                font-weight: bold;
+                margin-bottom: 0.15rem;
+                color: #000000;
+            }
+
+            .pdf-bottom-footer .pdf-url {
+                color: #A7802D;
+                font-weight: bold;
+            }
+        }
+
+        /* --- MEDIA QUERIES PARA ADAPTABILIDAD EN CELULARES --- */
+        @media (max-width: 768px) {
+            nav {
+                justify-content: center;
+                padding: 1rem;
+            }
+
+            .nav-links {
+                justify-content: center;
+                gap: 0.8rem;
+            }
+
+            /* Barra compacta de 1 sola línea en celular al entrar a un apartado */
+            nav.nav-compact {
+                justify-content: space-between;
+                padding: 0.45rem 1rem;
+                gap: 0.4rem;
+            }
+
+            nav.nav-compact .nav-brand {
+                gap: 8px;
+            }
+
+            nav.nav-compact .nav-brand img {
+                width: 30px;
+                height: 30px;
+            }
+
+            nav.nav-compact .nav-brand span {
+                font-size: 1rem;
+            }
+
+            nav.nav-compact .menu-toggle-btn {
+                display: inline-flex;
+            }
+
+            nav.nav-compact .nav-links {
+                display: none;
+                width: 100%;
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 0.65rem 0.9rem;
+                padding-top: 0.5rem;
+                margin-top: 0.35rem;
+                border-top: 1px solid var(--color-secundario-2);
+            }
+
+            nav.nav-compact.menu-open .nav-links {
+                display: flex;
+            }
+
+            nav.nav-compact .search-box {
+                display: none;
+            }
+
+            nav.nav-compact.menu-open .search-box {
+                display: flex;
+                margin: 0.3rem auto 0.2rem auto;
+            }
+
+            .hero-parallax {
+                height: 65vh;
+                min-height: 400px;
+                justify-content: center;
+            }
+
+            .hero-card {
+                margin-left: 0;
+                padding: 1.5rem;
+                text-align: center;
+                border-left: none;
+                border-top: 5px solid var(--color-primario-2);
+            }
+
+            .hero-card h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero-card p {
+                font-size: 1.1rem;
+            }
+
+            .section-banner-content h1 {
+                font-size: 2rem;
+            }
+
+            .article-container {
+                margin: 1.5rem 1rem 3rem 1rem;
+                padding: 1.5rem;
+            }
+
+            .oraciones-clean-bg {
+                padding: 1.5rem 0.8rem 3rem 0.8rem;
+            }
+
+            .tab-body-panel {
+                padding: 1.3rem 1.1rem;
+            }
+
+            .prayer-oval-card {
+                padding: 1.4rem 1.3rem;
+                border-radius: 22px;
+            }
+
+            .prayer-card-header h2 {
+                font-size: 1.05rem;
+            }
+
+            footer {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .social-container {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- MENÚ DE NAVEGACIÓN CON LOS 7 APARTADOS -->
+    <nav id="main-nav">
+        <a onclick="mostrarVista('inicio')" class="nav-brand">
+            <img src="logo.jpg" alt="Logo Dios Padre">
+            <span>Dios Padre</span>
+        </a>
+
+        <button type="button" class="menu-toggle-btn" onclick="toggleMenuCompacto()">
+            <i class="fa fa-bars"></i> Menú
+        </button>
+
+        <ul class="nav-links">
+            <li><a onclick="mostrarVista('inicio')" id="nav-inicio" class="active-link">Inicio</a></li>
+            <li><a onclick="mostrarVista('revelacion')" id="nav-revelacion">Revelación</a></li>
+            <li><a onclick="mostrarVista('material')" id="nav-material">Material</a></li>
+            <li><a onclick="mostrarVista('oraciones')" id="nav-oraciones">Oraciones</a></li>
+            <li><a onclick="mostrarVista('horas-santas')" id="nav-horas-santas">Horas Santas</a></li>
+            <li><a onclick="mostrarVista('cantos')" id="nav-cantos">Cantos</a></li>
+            <li><a onclick="mostrarVista('rosario')" id="nav-rosario">Rosario</a></li>
+        </ul>
+
+        <div class="search-box">
+            <i class="fa fa-search"></i>
+            <input type="text" placeholder="Buscar">
+        </div>
+    </nav>
+
+    <!-- ========================================== -->
+    <!-- VISTA PRINCIPAL (INICIO)                   -->
+    <!-- ========================================== -->
+    <main id="vista-inicio" class="section-view active">
+        
+        <!-- PORTADA CON VIDEO MP4 EN BUCLE -->
+        <section class="hero-parallax">
+            <video class="hero-video-bg" autoplay loop muted playsinline poster="portada.jpg">
+                <source src="portada.mp4" type="video/mp4">
+            </video>
+            <div class="hero-card">
+                <h1>Dios Padre</h1>
+                <p>Teología Básica de Dios Padre</p>
+            </div>
+        </section>
+
+        <!-- VIDEO DE YOUTUBE -->
+        <section class="video-section">
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/irKF5LLVC30" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <!-- CUADRÍCULA DE LAS 6 TARJETAS -->
+        <div class="main-container">
+            <div class="cards-grid">
+
+                <!-- TARJETA 1: REVELACIÓN -->
+                <div class="card-item">
+                    <img src="revelacion.jpeg" alt="Revelación" class="card-image">
+                    <div class="card-body">
+                        <h3 class="card-title">Revelación</h3>
+                        <div class="card-subtitle">El Padre le habla a sus hijos.</div>
+                        <p class="card-text">El mensaje del Padre fue una revelación privada a una religiosa de nombre Elisabetta Ravasio. Aquí encontrarás su historia.</p>
+                        <button onclick="mostrarVista('revelacion')" class="card-btn">Leer más</button>
+                    </div>
+                </div>
+
+                <!-- TARJETA 2: MATERIAL -->
+                <div class="card-item">
+                    <img src="material.jpeg" alt="Material" class="card-image">
+                    <div class="card-body">
+                        <h3 class="card-title">Material</h3>
+                        <div class="card-subtitle">Recursos e imágenes.</div>
+                        <p class="card-text">Encuentra material gráfico especializado en explicar el significado de la iconografía de la imagen de Dios Padre.</p>
+                        <button onclick="mostrarVista('material')" class="card-btn">Leer más</button>
+                    </div>
+                </div>
+
+                <!-- TARJETA 3: ORACIONES -->
+                <div class="card-item">
+                    <img src="oraciones.jpeg" alt="Oraciones" class="card-image">
+                    <div class="card-body">
+                        <h3 class="card-title">Oraciones</h3>
+                        <div class="card-subtitle">¿Cómo rendirle un culto a Dios Padre?</div>
+                        <p class="card-text">Una manera de mejorar nuestra relación con aquel que nos creó, es por medio de oraciones. Descubre aquí varios formatos: día santo, semana de adoración, novena bíblica, el mes de Dios Padre, entre otros.</p>
+                        <button onclick="mostrarVista('oraciones')" class="card-btn">Leer más</button>
+                    </div>
+                </div>
+
+                <!-- TARJETA 4: HORAS SANTAS -->
+                <div class="card-item">
+                    <img src="horas-santas.jpg" alt="Horas Santas" class="card-image">
+                    <div class="card-body">
+                        <h3 class="card-title">Horas Santas</h3>
+                        <div class="card-subtitle">Adoración y Contemplación</div>
+                        <p class="card-text">Formato exclusivo para Dios Padre</p>
+                        <button onclick="mostrarVista('horas-santas')" class="card-btn">Leer más</button>
+                    </div>
+                </div>
+
+                <!-- TARJETA 5: CANTOS -->
+                <div class="card-item">
+                    <img src="cantos.jpg" alt="Cantos" class="card-image">
+                    <div class="card-body">
+                        <h3 class="card-title">Cantos</h3>
+                        <div class="card-subtitle">Alabanza y Glorificación</div>
+                        <p class="card-text">Una colección exclusiva de cantos de nuestra autoría dedicados a glorificar la primera persona de la Santísima Trinidad.</p>
+                        <button onclick="mostrarVista('cantos')" class="card-btn">Leer más</button>
+                    </div>
+                </div>
+
+                <!-- TARJETA 6: ROSARIO -->
+                <div class="card-item">
+                    <img src="rosario.jpeg" alt="Rosario de Dios Padre" class="card-image">
+                    <div class="card-body">
+                        <h3 class="card-title">Rosario</h3>
+                        <div class="card-subtitle">Guía de Recitación.</div>
+                        <p class="card-text">Descubre paso a paso cómo rezar el Rosario a Dios Padre, sus cinco misterios, las jaculatorias y las letanías con aprobación eclesiástica.</p>
+                        <button onclick="mostrarVista('rosario')" class="card-btn">Leer más</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- ========================================== -->
+    <!-- VISTA 1: REVELACIÓN                        -->
+    <!-- ========================================== -->
+    <section id="vista-revelacion" class="section-view">
+        <div class="section-banner" style="background-image: url('revelacion.jpeg');">
+            <div class="section-banner-content">
+                <h1>Revelación</h1>
+                <p>El Padre le habla a sus hijos.</p>
+            </div>
+        </div>
+        <div class="article-container">
+            <button onclick="mostrarVista('inicio')" class="back-btn"><i class="fa fa-arrow-left"></i> Volver al Inicio</button>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- VISTA 2: MATERIAL                          -->
+    <!-- ========================================== -->
+    <section id="vista-material" class="section-view">
+        <div class="section-banner" style="background-image: url('material.jpeg');">
+            <div class="section-banner-content">
+                <h1>Material</h1>
+                <p>Recursos e imágenes.</p>
+            </div>
+        </div>
+        <div class="article-container">
+            <button onclick="mostrarVista('inicio')" class="back-btn"><i class="fa fa-arrow-left"></i> Volver al Inicio</button>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- VISTA 3: ORACIONES                         -->
+    <!-- ========================================== -->
+    <section id="vista-oraciones" class="section-view">
+        <div class="section-banner" style="background-image: url('oraciones.jpeg');">
+            <div class="section-banner-content">
+                <h1>Oraciones</h1>
+                <p>¿Cómo rendirle un culto a Dios Padre?</p>
+            </div>
+        </div>
+
+        <div class="oraciones-clean-bg">
+            <div class="oraciones-wrapper">
+                <button onclick="mostrarVista('inicio')" class="back-btn"><i class="fa fa-arrow-left"></i> Volver al Inicio</button>
+
+                <!-- PESTAÑAS DE ORACIONES -->
+                <div class="tabs-header">
+                    <button class="tab-btn active" onclick="cambiarPestana(event, 'vista-oraciones', 'tab-manana')">ORACIONES DE LA MAÑANA</button>
+                    <!-- Aquí se irán añadiendo las próximas pestañas -->
+                </div>
+
+                <!-- CONTENEDOR DE LA PESTAÑA ACTIVA -->
+                <div class="tab-body-panel">
+                    
+                    <!-- CONTENIDO PESTAÑA 1: ORACIONES DE LA MAÑANA -->
+                    <div id="tab-manana" class="tab-content active">
+                        
+                        <!-- TEXTO INTRODUCTORIO SIN RECUADRO -->
+                        <div class="intro-plain">
+                            <p>Es bueno agradecerle a Dios nuestro Padre por un día más de vida, porque despertamos, porque abrimos los ojos, ya que Él nos da otra oportunidad de vivir, de ser felices y hacer felices a las personas que amamos, es otra página en blanco donde podemos escribir las líneas de nuestra historia con tinta de alegría, pero para lograrlo al iniciar el día debemos ponernos en su presencia, para invocarlo como Padre como su hijo Jesús lo hacía y pedirle que nos acompañe a lo largo del día.</p>
+                            <p>Porque si le dedicamos un momento, un minuto de oración a Dios Padre por las mañanas nuestro corazón encontrará paz y nuestro ser las fuerzas para comenzar el nuevo día que nos ha regalado.</p>
+                            <p>Les presentamos estas oraciones de la mañana esperando qué sean de su agrado:</p>
+                        </div>
+
+                        <!-- ÍNDICE INTERACTIVO -->
+                        <ul class="prayer-index">
+                            <li><a onclick="irAElemento('oracion-1')"><i class="fa fa-chevron-right"></i> DELANTE DE TU PRESENCIA</a></li>
+                            <li><a onclick="irAElemento('oracion-2')"><i class="fa fa-chevron-right"></i> PADRE ERES MI AMANECER</a></li>
+                            <li><a onclick="irAElemento('oracion-3')"><i class="fa fa-chevron-right"></i> LA PRIMERA LUZ DE LA MAÑANA</a></li>
+                            <li><a onclick="irAElemento('oracion-4')"><i class="fa fa-chevron-right"></i> LA MÁS BELLA REALIDAD</a></li>
+                            <li><a onclick="irAElemento('oracion-5')"><i class="fa fa-chevron-right"></i> BENDICIÓN DE ADORACIÓN</a></li>
+                            <li><a onclick="irAElemento('oracion-6')"><i class="fa fa-chevron-right"></i> MI MIRADA TE BUSCA</a></li>
+                            <li><a onclick="irAElemento('oracion-7')"><i class="fa fa-chevron-right"></i> UN CIELO DE LUZ</a></li>
+                        </ul>
+
+                        <!-- RECUADROS HORIZONTALES OVALADOS DE CADA ORACIÓN -->
+                        <div class="prayers-stack">
+
+                            <!-- ORACIÓN 1 -->
+                            <article id="oracion-1" class="prayer-oval-card">
+                                <div class="prayer-card-header">
+                                    <h2>DELANTE DE TU PRESENCIA</h2>
+                                    <div class="prayer-card-actions">
+                                        <button onclick="compartirTarjeta('oracion-1', 'Oraciones de la Mañana')" class="action-circle-btn" title="Compartir oración">
+                                            <i class="fa fa-share-nodes"></i>
+                                        </button>
+                                        <button onclick="guardarTarjetaPDF('oracion-1', 'Oraciones de la Mañana')" class="action-circle-btn" title="Guardar como PDF">
+                                            <i class="fa fa-file-pdf"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="prayer-body-content">
+                                    <p>Padre, gracias por permitirme contemplarte y aunque no soy digno de estar delante de tu presencia, te agradezco por estar aquí y permitirme mirarte, por eso confiando en ti, en tu paciencia, amor y misericordia; me atrevo a dirigir mi mirada hacia ti Padre del cielo, para platicar contigo, decirte mis necesidades y hacerte mis peticiones. Por favor cuida de mi familia, bendice nuestro trabajo, cuida nuestra salud, porque sé Padre mío que siempre estás conmigo.</p>
+                                    <p>Padre divino, dulce esperanza de nuestras almas, que tú seas conocido, alabado y amado por todos los hombres.</p>
+                                    <p>Padre divino, bondad infinita que se infunde sobre todos los pueblos, que tú seas conocido, alabado y amado por todos los hombres.</p>
+                                    <p>Padre divino, roció beneficioso de la humanidad que tú seas conocido, alabado y amado por todos los hombres. Amén</p>
+                                </div>
+                            </article>
+
+                            <!-- ORACIÓN 2 -->
+                            <article id="oracion-2" class="prayer-oval-card">
+                                <div class="prayer-card-header">
+                                    <h2>PADRE ERES MI AMANECER</h2>
+                                    <div class="prayer-card-actions">
+                                        <button onclick="compartirTarjeta('oracion-2', 'Oraciones de la Mañana')" class="action-circle-btn" title="Compartir oración">
+                                            <i class="fa fa-share-nodes"></i>
+                                        </button>
+                                        <button onclick="guardarTarjetaPDF('oracion-2', 'Oraciones de la Mañana')" class="action-circle-btn" title="Guardar como PDF">
+                                            <i class="fa fa-file-pdf"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="prayer-body-content">
+                                    <p class="prayer-verse">Eres mi mañana Padre Dios
+Gracias mi Padre Dios por ser mi amanecer
+Por darle un nuevo día a mi ser
+Por ser el sol de mi corazón
+Te bendigo, porque eres una bendición
+Gracias Padre mío por darme un trabajo
+Con el cual puedo proveer lo necesario
+A mi hogar, a mi familia amada
+Gracias por tu providencia, por lo que nos da, por la comida
+Por la salud que nos brinda, por la ropa que son como tus brazos que nos abrigan,
+Por todo lo que generosamente nos otorgas.
+Gracias Padre mío
+Por tu presencia y compañía,
+Que llenan mi corazón con amor, con fuerza
+Con fe, esperanza y caridad, porque eres mi seguridad
+Padre mío sabes que te necesito, eres como mi respiración, como mi aliento, si tú no estás conmigo, no quiero empezar el día, pero si tú me acompañas, lo iniciaré con tu fuerza, con tu guía, entonces me irá bien
+Y a mi hogar regresaré con bien. Amén</p>
+                                </div>
+                            </article>
+
+                            <!-- ORACIÓN 3 -->
+                            <article id="oracion-3" class="prayer-oval-card">
+                                <div class="prayer-card-header">
+                                    <h2>LA PRIMERA LUZ DE LA MAÑANA</h2>
+                                    <div class="prayer-card-actions">
+                                        <button onclick="compartirTarjeta('oracion-3', 'Oraciones de la Mañana')" class="action-circle-btn" title="Compartir oración">
+                                            <i class="fa fa-share-nodes"></i>
+                                        </button>
+                                        <button onclick="guardarTarjetaPDF('oracion-3', 'Oraciones de la Mañana')" class="action-circle-btn" title="Guardar como PDF">
+                                            <i class="fa fa-file-pdf"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="prayer-body-content">
+                                    <p>Padre celestial está amaneciendo, ya llego la primera luz de la mañana, estoy abriendo mis ojos, pero antes de que ocurriera esto, tú ya estabas conmigo a mi lado como un sol que me anuncia que es un nuevo día, por favor que seas lo primero que vea, ya que el alba antes de aparecer en el horizonte se ilumino contigo y aprendió a brillar de ti, así quiero hacer yo lo mismo, estar delante de tu presencia que brilla con luz propia y contemplar su claridad, porque sé que disipara las dudas y los miedos de comenzar este nuevo día, por eso tengo que agradecerte que estás aquí conmigo, que me has regalado otra día más de vida, que estás haciendo latir mi corazón y en el sonido de sus latidos me recuerdas que tengo todo para ser feliz, familia, salud, trabajo, a alguien por quien luchar, a alguien por quien debo salir al mundo para pelear y regresar a su lado, un motivo para salir adelante, por eso tengo que pedirte ayúdame que hoy todo salga bien, por favor con tu divina mano cuídame en mi camino para llegar a cumplir mis labores, ya que por ti tengo trabajo y aunque a diario me levanto temprano, cansado y con sueño, sabes que lo hago por el amor a las personas que me has dado, porque sé que tú me amas con un amor desmedido, por eso te pido por los amados míos, guárdalos en tu presencia amorosa, e ilumínalos con tu luz para poder ver todos juntos como termina este día. Amén</p>
+                                </div>
+                            </article>
+
+                            <!-- ORACIÓN 4 -->
+                            <article id="oracion-4" class="prayer-oval-card">
+                                <div class="prayer-card-header">
+                                    <h2>LA MÁS BELLA REALIDAD</h2>
+                                    <div class="prayer-card-actions">
+                                        <button onclick="compartirTarjeta('oracion-4', 'Oraciones de la Mañana')" class="action-circle-btn" title="Compartir oración">
+                                            <i class="fa fa-share-nodes"></i>
+                                        </button>
+                                        <button onclick="guardarTarjetaPDF('oracion-4', 'Oraciones de la Mañana')" class="action-circle-btn" title="Guardar como PDF">
+                                            <i class="fa fa-file-pdf"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="prayer-body-content">
+                                    <p>Padre del cielo, ya amaneció pero siento como si apenas me hubiera acostado a dormir, me cuesta tanto levantarme, es que mi mente durante la noche tuvo un pensamiento que me quito la calma, ese problema en mi cabeza solo daba vueltas, por eso en mi cama mi cuerpo no tuvo descanso, no encontró reposo, por esta razón en esta mañana estoy buscando la faz de tu presencia para que a mi alma le des paz y a mi corazón la calma, te busco para que me des fuerzas, ya que no las pude recuperar en la noche con sus sueños, las estrellas que llegaron con la luna no me abrigaron con su luz, por eso con tu presencia que es más bella que todas ellas reconfórtame, ya que es como un lucero matinal que me brinda el calor de su amor haciendo así tranquila la mañana y esta realidad es más bella que cualquier efímero y hermoso sueño. Por todo esto te pido ayúdame, bendíceme, reconfórtame en este día y sé tú mis fuerzas. Amén</p>
+                                </div>
+                            </article>
+
+                            <!-- ORACIÓN 5 -->
+                            <article id="oracion-5" class="prayer-oval-card">
+                                <div class="prayer-card-header">
+                                    <h2>BENDICIÓN DE ADORACIÓN</h2>
+                                    <div class="prayer-card-actions">
+                                        <button onclick="compartirTarjeta('oracion-5', 'Oraciones de la Mañana')" class="action-circle-btn" title="Compartir oración">
+                                            <i class="fa fa-share-nodes"></i>
+                                        </button>
+                                        <button onclick="guardarTarjetaPDF('oracion-5', 'Oraciones de la Mañana')" class="action-circle-btn" title="Guardar como PDF">
+                                            <i class="fa fa-file-pdf"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="prayer-body-content">
+                                    <p>Se abren mis ojos cargados de sueño, se sienten pesados, se cierran y me hacen sentir que necesito más descanso, quiero seguir dormido pero no puedo porque tengo que realizar mis actividades, por eso Padre del cielo abre mis ojos para que seas lo primero que vean y así deseen quedarse abiertos para contemplar la belleza de tu presencia, por favor que tu nombre sea lo primero que pronuncie, que mis palabras sean para invocarte como Padre y así lo primero que mencione sea para ti una bendición de adoración, porque quiero que unas mi mente, corazón y cuerpo con un lazo celestial único y sin igual, ya que necesito salir bien para cumplir con mis deberes, tal vez no tenga fuerzas ni ganas, pero si tú me motivas y acompañas saldré lleno de confianza y valor para iniciar mis actividades y al terminar mi labor llegaré a casa y veré el signo visible de tu presencia con amor y te diré gracias Padre del cielo por cuidarme en el regalo de este día que me has dado. Amén</p>
+                                </div>
+                            </article>
+
+                            <!-- ORACIÓN 6 -->
+                            <article id="oracion-6" class="prayer-oval-card">
+                                <div class="prayer-card-header">
+                                    <h2>MI MIRADA TE BUSCA</h2>
+                                    <div class="prayer-card-actions">
+                                        <button onclick="compartirTarjeta('oracion-6', 'Oraciones de la Mañana')" class="action-circle-btn" title="Compartir oración">
+                                            <i class="fa fa-share-nodes"></i>
+                                        </button>
+                                        <button onclick="guardarTarjetaPDF('oracion-6', 'Oraciones de la Mañana')" class="action-circle-btn" title="Guardar como PDF">
+                                            <i class="fa fa-file-pdf"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="prayer-body-content">
+                                    <p>Ya desperté pero me levanto de malas, en vez de bendecirte Dios Padre mío me quejo, en vez de agradecerte que estás conmigo inicio mi día pensando ya se me hizo tarde, por eso no tengo tiempo para ti, siendo honesto no te quiero dedicar ni un pequeño momento de oración, pero que tal si primero te buscara a ti mi Padre del cielo, tú después todo me darías por añadidura, por eso desde hoy te invocaré ya que mi corazón te siente, mi mirada te busca y mi alma clama “Abbá” necesito tu ayuda, que malo he sido contigo he despertado cuando muchos otros no lo hicieron, tengo preocupaciones pero eso demuestra que me has dado personas que me importan, que para mí son valiosas, por favor cúbreme con tu presencia para cumplir con mis labores de este día y que tu mano divina proteja a los que mi corazón tú sabes que ama. Amén</p>
+                                </div>
+                            </article>
+
+                            <!-- ORACIÓN 7 -->
+                            <article id="oracion-7" class="prayer-oval-card">
+                                <div class="prayer-card-header">
+                                    <h2>UN CIELO DE LUZ</h2>
+                                    <div class="prayer-card-actions">
+                                        <button onclick="compartirTarjeta('oracion-7', 'Oraciones de la Mañana')" class="action-circle-btn" title="Compartir oración">
+                                            <i class="fa fa-share-nodes"></i>
+                                        </button>
+                                        <button onclick="guardarTarjetaPDF('oracion-7', 'Oraciones de la Mañana')" class="action-circle-btn" title="Guardar como PDF">
+                                            <i class="fa fa-file-pdf"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="prayer-body-content">
+                                    <p>Escucho todos los días una dulce voz por las mañanas que me dice: levántate y brilla, que ha llegado tu luz y la Gloria de Yahvé amaneció sobre ti. Mientras las tinieblas cubrían la tierra y los pueblos estaban en la noche, sobre ti se levantó Yahvé y sobre ti apareció su Gloria.</p>
+                                    <p>Por eso digo: Padre de los cielos que tus hijos amados todos los pueblos se dirijan hacia tu luz, al resplandor de tu aurora.</p>
+                                    <p>Levanto los ojos a mí alrededor y te contemplo en un cielo de luz, por eso me pongo radiante y palpita mi corazón muy emocionado, se me estremece y se me ensancha, porque ya no tengo necesidad del sol para que alumbre mi día, ni de la luna para la noche. Porque Yahvé Padre celeste eres mi luz eterna y mi esplendor, el sol no se pondrá jamás y la luna no desaparecerá más, porque Yahvé serás mi luz perpetúa en este lugar santo la casa donde tú resides. Amén</p>
+                                </div>
+                            </article>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- VISTA 4: HORAS SANTAS                      -->
+    <!-- ========================================== -->
+    <section id="vista-horas-santas" class="section-view">
+        <div class="section-banner" style="background-image: url('horas-santas.jpg');">
+            <div class="section-banner-content">
+                <h1>Horas Santas</h1>
+                <p>Formato exclusivo para Dios Padre</p>
+            </div>
+        </div>
+
+        <div class="oraciones-clean-bg">
+            <div class="oraciones-wrapper">
+                <button onclick="mostrarVista('inicio')" class="back-btn"><i class="fa fa-arrow-left"></i> Volver al Inicio</button>
+
+                <!-- PESTAÑAS DE HORAS SANTAS -->
+                <div class="tabs-header">
+                    <button class="tab-btn active" onclick="cambiarPestana(event, 'vista-horas-santas', 'tab-adviento-1')">ADVIENTO 1</button>
+                    <!-- Aquí se irán añadiendo las futuras pestañas de Horas Santas -->
+                </div>
+
+                <!-- CONTENEDOR DE LA PESTAÑA ACTIVA -->
+                <div class="tab-body-panel">
+                    
+                    <!-- CONTENIDO PESTAÑA: ADVIENTO 1 -->
+                    <div id="tab-adviento-1" class="tab-content active">
+                        
+                        <div class="hora-santa-toolbar">
+                            <span>Hora Santa a Dios Padre — Tiempo de Adviento</span>
+                            <div class="prayer-card-actions">
+                                <button onclick="compartirHoraSantaCompleta('tab-adviento-1', 'Hora Santa: Adviento 1')" class="btn-hora-completa" title="Compartir Hora Santa completa">
+                                    <i class="fa fa-share-nodes"></i> Compartir
+                                </button>
+                                <button onclick="guardarHoraSantaCompletaPDF('tab-adviento-1', 'Hora Santa a Dios Padre - Adviento 1')" class="btn-hora-completa" title="Guardar Hora Santa completa en PDF">
+                                    <i class="fa fa-file-pdf"></i> PDF Completo
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- ÍNDICE INTERACTIVO DE LA HORA SANTA -->
+                        <ul class="prayer-index">
+                            <li><a onclick="irAElemento('hs-adv1-1')"><i class="fa fa-chevron-right"></i> INICIO Y ACTO DE CONTRICIÓN (SALMO 6)</a></li>
+                            <li><a onclick="irAElemento('hs-adv1-2')"><i class="fa fa-chevron-right"></i> SALUDOS BÍBLICOS</a></li>
+                            <li><a onclick="irAElemento('hs-adv1-3')"><i class="fa fa-chevron-right"></i> CATEQUESIS Y PALABRA DE DIOS</a></li>
+                            <li><a onclick="irAElemento('hs-adv1-4')"><i class="fa fa-chevron-right"></i> MEDITACIÓN: DIMENSIONES DEL ADVIENTO</a></li>
+                            <li><a onclick="irAElemento('hs-adv1-5')"><i class="fa fa-chevron-right"></i> ORACIÓN A DIOS PADRE POR EL ADVIENTO HISTÓRICO Y ESCATOLÓGICO</a></li>
+                            <li><a onclick="irAElemento('hs-adv1-6')"><i class="fa fa-chevron-right"></i> SALMO RESPONSORIAL 80</a></li>
+                            <li><a onclick="irAElemento('hs-adv1-7')"><i class="fa fa-chevron-right"></i> ORACIÓN A CRISTO EN EL ADVIENTO</a></li>
+                            <li><a onclick="irAElemento('hs-adv1-8')"><i class="fa fa-chevron-right"></i> ORACIÓN AL ESPÍRITU SANTO EN ADVIENTO</a></li>
+                            <li><a onclick="irAElemento('hs-adv1-9')"><i class="fa fa-chevron-right"></i> LITURGIA CELESTIAL</a></li>
+                            <li><a onclick="irAElemento('hs-adv1-10')"><i class="fa fa-chevron-right"></i> CATEQUESIS DE BENEDICTO XVI: MARANA THA</a></li>
+                            <li><a onclick="irAElemento('hs-adv1-11')"><i class="fa fa-chevron-right"></i> SÚPLICAS FINALES: MARANA THA Y RESERVA</a></li>
+                        </ul>
+
+                        <!-- BLOQUES DE LA HORA SANTA -->
+                        <div class="prayers-stack">
+
+                            <!-- BLOQUE 1: INICIO Y ACTO DE CONTRICIÓN -->
+                            <article id="hs-adv1-1" class="prayer-oval-card">
+                                <div class="prayer-card-header">
+                                    <h2>INICIO Y ACTO DE CONTRICIÓN: SALMO 6</h2>
+                                    <div class="prayer-card-actions">
+                                        <button onclick="compartirTarjeta('hs-adv1-1', 'Hora Santa: Adviento 1')" class="action-circle-btn" title="Compartir sección">
+                                            <i class="fa fa-share-nodes"></i>
+                                        </button>
+                                        <button onclick="guardarTarjetaPDF('hs-adv1-1', 'Hora Santa: Adviento 1')" class="action-circle-btn" title="Guardar como PDF">
+                                            <i class="fa fa-file-pdf"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="prayer-body-content">
+                                    <p><span class="rol-guia">Guía:</span> En el nombre del Padre, del Hijo y del Espíritu Santo. Amén.</p>
+                                    <div class="subtitulo-seccion">Canto inicial: Cantemos al Amor de los Amores</div>
+                                    <p class="prayer-verse">Cantemos al amor de los amores,
+cantemos al Señor;
+¡Dios está aquí! Venid, adoradores, adoremos a Cristo Redentor.
+Gloria a Cristo Jesús; cielos y tierra, bendecid al Señor;
+honor y gloria a Ti, Rey de la gloria; amor por siempre a Ti, Dios del amor.
+Unamos nuestra voz a los cantares del coro celestial;
+¡Dios está aquí! Al Dios de los altares alabemos con gozo angelical.</p>
+                                    <p><span class="rol-guia">Guía:</span> Bendito sea el nombre del Señor.<br>
+                                    <span class="rol-todos">Todos:</span> Ahora y por siempre. <em>(3 veces)</em></p>
+
+                                    <div class="subtitulo-seccion">Acto de Contrición: Salmo 6</div>
+                                    <p><span class="rol-guia">Guía:</span> El Salmo 6 es el primero de los salmos penitenciales de David, expresa ¿cómo clamar a Dios en momentos de extrema angustia? Este lamento personal revela el sufrimiento físico y emocional del salmista, implorando la misericordia divina del Señor Yahvé.</p>
+                                    <p><span class="rol-guia">Guía:</span> 2. Señor, no me reprendas en tu ira, ni me castigues si estás enojado.</p>
+                                    <p><span class="rol-todos">Todos:</span> 3. Ten compasión de mí que estoy sin fuerzas; sáname pues no puedo sostenerme.</p>
+                                    <p><span class="rol-guia">Guía:</span> 4. Aquí estoy sumamente perturbado, y tú, Señor, ¿hasta cuándo?...</p>
+                                    <p><span class="rol-todos">Todos:</span> 5. Vuélvete a mí, Señor, salva mi vida, y líbrame por tu gran compasión.</p>
+                                    <p><span class="rol-guia">Guía:</span> 6. Pues, ¿quién se acordará de ti entre los muertos? ¿Quién te alabará donde reina la muerte?</p>
+                                    <p><span class="rol-todos">Todos:</span> 7. Extenuado estoy de tanto gemir, cada noche empapo mi cama y con mis lágrimas inundo mi lecho.</p>
+                                    <p><span class="rol-guia">Guía:</span> 8. Mis ojos se consumen de tristeza, he envejecido al ver tantos enemigos.</p>
+                                    <p><span class="rol-todos">Todos:</span> 9. Aléjense de mí, ustedes malvados, porque el Señor oyó la voz de mi llanto.</p>
+                                    <p><span class="rol-guia">Guía:</span> 10. El Señor atendió mi súplica, el Señor recogió mi oración.</p>
+                                    <p><span class="rol-todos">Todos:</span> 11. ¡Que todos mis contrarios se confundan, y no puedan reponerse, que en un instante se corran, llenos de vergüenza! Gloria al Padre, al Hijo y al Espíritu Santo, como era en el principio ahora y siempre por los siglos de los siglos. Amén.</p>
+                                </div>
+                            </article>
+
+                            <!-- BLOQUE 2: SALUDOS BÍBLICOS -->
+                            <article id="hs-adv1-2" class="prayer-oval-card">
+                                <div class="prayer-card-header">
+                                    <h2>SALUDOS BÍBLICOS</h2>
+                                    <div class="prayer-card-actions">
+                                        <button onclick="compartirTarjeta('hs-adv1-2', 'Hora Santa: Adviento 1')" class="action-circle-btn" title="Compartir sección">
+                                            <i class="fa fa-share-nodes"></i>
+                                        </button>
+                                        <button onclick="guardarTarjetaPDF('hs-adv1-2', 'Hora Santa: Adviento 1')" class="action-circle-btn" title="Guardar como PDF">
+                                            <i class="fa fa-file-pdf"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="prayer-body-content">
+                                    <p><span class="rol-guia">Guía:</span> Pablo, apóstol de Cristo Jesús por voluntad de Dios para anunciar la Promesa de vida que está en Cristo Jesús. (II Tm 1,1)</p>
+                                    <p><span class="rol-todos">Todos:</span> Gracia, misericordia y paz de parte de Dios Padre y de Cristo Jesús Señor nuestro. (II Tm 1,2)</p>
+                                    <p class="nota-liturgica"><span class="rol-guia">Guía:</span> Padre Nuestro, Ave María, Gloria. / Canto.</p>
+                                    <p><span class="rol-guia">Guía:</span> Doy gracias a Dios, a quien, como mis antepasados, rindo culto con una conciencia pura,</p>
+                                    <p><span class="rol-todos">Todos:</span> cuando continuamente, noche y día, me acuerdo de ti en mis oraciones. (II Tm 1,3)</p>
+                                    <p class="nota-liturgica"><span class="rol-guia">Guía:</span> Padre Nuestro, Ave María, Gloria. / Canto.</p>
+                                </div>
+                            </article>
+
+                            <!-- BLOQUE 3: CATEQUESIS Y PALABRA DE DIOS -->
+                            <article id="hs-adv1-3" class="prayer-oval-card">
+                                <div class="prayer-card-header">
+                                    <h2>CATEQUESIS Y PALABRA DE DIOS</h2>
+                                    <div class="prayer-card-actions">
+                                        <button onclick="compartirTarjeta('hs-adv1-3', 'Hora Santa: Adviento 1')" class="action-circle-btn" title="Compartir sección">
+                                            <i class="fa fa-share-nodes"></i>
+                                        </button>
+                                        <button onclick="guardarTarjetaPDF('hs-adv1-3', 'Hora Santa: Adviento 1')" class="action-circle-btn" title="Guardar como PDF">
+                                            <i class="fa fa-file-pdf"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="prayer-body-content">
+                                    <div class="subtitulo-seccion">Catequesis</div>
+                                    <p><span class="rol-guia">Guía:</span> Hay una expresión en lengua aramea: "Marana tha", que significa ven Señor nuestro, ven Señor Jesús. Esta es la oración que hacemos durante este tiempo litúrgico de Adviento y esto lo podemos corroborar en el Catecismo de la Iglesia Católica en el numeral 2817:</p>
+                                    <p>Esta petición es el Marana Tha, el grito del Espíritu y de la Esposa: "Ven, Señor Jesús": «Incluso aunque esta oración no nos hubiera mandado pedir el advenimiento del Reino, habríamos tenido que expresar esta petición, dirigiéndonos con premura a la meta de nuestras esperanzas. Las almas de los mártires, bajo el altar, invocan al Señor con grandes gritos: "¿Hasta cuándo, Dueño santo y veraz, vas a estar sin hacer justicia por nuestra sangre a los habitantes de la tierra?" (Ap 6, 10). En efecto, los mártires deben alcanzar la justicia al fin de los tiempos. Señor, ¡apresura, pues, la venida de tu Reino!» (Tertuliano, De oratione, 5, 2-4). (CIC 2817)</p>
+                                    <p>El numeral 1130 del Catecismo de la Iglesia Católica nos dice: La Iglesia celebra el Misterio de su Señor "hasta que él venga" y "Dios sea todo en todos" (1 Co 11, 26; 15, 28). Desde la era apostólica, la liturgia es atraída hacia su término por el gemido del Espíritu en la Iglesia: ¡Marana tha! (1 Co 16,22). La liturgia participa así en el deseo de Jesús: "Con ansia he deseado comer esta Pascua con vosotros [...] hasta que halle su cumplimiento en el Reino de Dios" (Lc 22,15-16). En los sacramentos de Cristo, la Iglesia recibe ya las arras de su herencia, participa ya en la vida eterna, aunque "aguardando la feliz esperanza y la manifestación de la gloria del Gran Dios y Salvador nuestro Jesucristo" (Tt 2,13). "El Espíritu y la Esposa dicen: ¡Ven! [...] ¡Ven, Señor Jesús!" (Ap 22,17.20).</p>
+
+                                    <div class="subtitulo-seccion">Ahora escuchemos la Palabra de Dios: Profeta Isaías (63, 16-17. 19; 64, 2-7)</div>
+                                    <p><span class="rol-guia">Guía:</span> Porque tú eres nuestro Padre, que Abraham no nos conoce, ni Israel nos recuerda. Tú, Yahveh, eres nuestro Padre, tu nombre es «El que nos rescata» desde siempre. ¿Por qué nos dejaste errar, Yahveh, fuera de tus caminos, endurecerse nuestros corazones lejos de tu temor? Vuélvete, por amor de tus siervos, por las tribus de tu heredad.</p>
+                                    <p>Ojalá rasgaras los cielos y bajaras, estremeciendo las montañas con tu presencia. Descendiste y los montes se estremecieron con tu presencia. Jamás se oyó decir, ni nadie vio jamás que otro Dios, fuera de ti, hiciera tales cosas en favor de los que esperan en él. Tú sales al encuentro del que practica alegremente la justicia y no pierde de vista tus mandamientos.</p>
+                                    <p>Estabas airado porque nosotros pecábamos y te éramos siempre rebeldes. Todos éramos impuros y nuestra justicia era como trapo asqueroso; todos estábamos marchitos, como las hojas, y nuestras culpas nos arrebataban, como el viento. Nadie invocaba tu nombre, nadie se levantaba para refugiarse en ti, porque nos ocultabas tu rostro y nos dejabas a merced de nuestras culpas. Pues bien, Yahveh, tú eres nuestro Padre. Nosotros la arcilla, y tú nuestro alfarero, la hechura de tus manos todos nosotros. Palabra de Dios.</p>
+
+                                    <div class="subtitulo-seccion">Lectura del Evangelio (San Marcos 13, 33-37)</div>
+                                    <p><span class="rol-guia">Guía:</span> En aquel tiempo, Jesús dijo a sus discípulos: "Velen y estén preparados, porque no saben cuándo llegará el momento. Así como un hombre que se va de viaje, deja su casa y encomienda a cada quien lo que debe hacer y encarga al portero que esté velando, así también velen ustedes, pues no saben a qué hora va a regresar el dueño de la casa: si al anochecer, a la medianoche, al canto del gallo o a la madrugada. No vaya a suceder que llegue de repente y los halle durmiendo. Lo que les digo a ustedes, lo digo para todos: permanezcan alerta". Palabra del Señor.</p>
+                                </div>
+                            </article>
+
+                            <!-- BLOQUE 4: MEDITACIÓN -->
+                            <article id="hs-adv1-4" class="prayer-oval-card">
+                                <div class="prayer-card-header">
+                                    <h2>MEDITACIÓN: DIMENSIONES DEL ADVIENTO</h2>
+                                    <div class="prayer-card-actions">
+                                        <button onclick="compartirTarjeta('hs-adv1-4', 'Hora Santa: Adviento 1')" class="action-circle-btn" title="Compartir sección">
+                                            <i class="fa fa-share-nodes"></i>
+                                        </button>
+                                        <button onclick="guardarTarjetaPDF('hs-adv1-4', 'Hora Santa: Adviento 1')" class="action-circle-btn" title="Guardar como PDF">
+                                            <i class="fa fa-file-pdf"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="prayer-body-content">
+                                    <p><span class="rol-guia">Guía:</span> El Adviento es el inicio del año litúrgico dentro de la Iglesia Católica. El color litúrgico de los ornamentos en este tiempo es el morado; el color rosa se usa el tercer domingo de Adviento, Gaudete es el nombre que recibe este domingo. El domingo del Gaudete quiere decir "regocíjense", "alégrense".</p>
+                                    <p>El Adviento es un tiempo de ayuno, oración y preparación para celebrar el nacimiento de Cristo. Comienza 4 semanas antes de Navidad. El Adviento del latín <em>Adventus</em> quiere decir "venida" y es un tiempo donde los fieles cristianos dedican a la oración y reflexión caracterizado por la espera vigilante (es decir, tiempo de esperanza en el enviado de Dios Padre y de vigilia), de arrepentimiento, de perdón y de alegría.</p>
+                                    <p>El Adviento tiene tres dimensiones: Adviento Histórico, Adviento Místico y Adviento Escatológico.</p>
+                                    <p><strong>Adviento Histórico:</strong> Comienza con el protoevangelio, es decir, con la promesa que Yahveh Dios hace de enviar al Salvador: <em>Entonces Yahveh Dios dijo a la serpiente: «Por haber hecho esto, maldita seas entre todas las bestias y entre todos los animales del campo. Sobre tu vientre caminarás, y polvo comerás todos los días de tu vida. Enemistad pondré entre ti y la mujer, y entre tu linaje y su linaje: él te pisará la cabeza mientras acechas tú su calcañar» (Gn 3,14-15)</em>. Esta espera abarca todo el Antiguo Testamento, va desde Adán hasta la encarnación del Unigénito de Dios. Esta historia es identificarse con aquellas personas que deseaban ansiosamente la llegada del Mesías, pero recordando siempre que Dios Padre ya envió a su Ungido.</p>
+                                    <p><strong>Adviento Místico:</strong> Es la preparación moral del hombre e iniciar su conversión para la venida del Señor. Es un Adviento actual. Es tiempo propicio para la evangelización y la oración que dispone al hombre, como persona, y a la comunidad humana, como sociedad, a aceptar la salvación que viene del Señor. Jesús es el Señor que viene constantemente al hombre.</p>
+                                    <p><strong>Adviento Escatológico:</strong> Es la segunda venida gloriosa de Cristo al final de los tiempos, es decir la Parusía, y juzgará a vivos y muertos y su reino no tendrá fin.</p>
+                                    <p><span class="rol-todos">Todos:</span> Bendito sea Dios Padre por haber preparado la venida de su hijo Jesús. Amén.</p>
+                                </div>
+                            </article>
+
+                            <!-- BLOQUE 5: ORACIÓN A DIOS PADRE -->
+                            <article id="hs-adv1-5" class="prayer-oval-card">
+                                <div class="prayer-card-header">
+                                    <h2>ORACIÓN A DIOS PADRE POR EL ADVIENTO HISTÓRICO Y ESCATOLÓGICO</h2>
+                                    <div class="prayer-card-actions">
+                                        <button onclick="compartirTarjeta('hs-adv1-5', 'Hora Santa: Adviento 1')" class="action-circle-btn" title="Compartir sección">
+                                            <i class="fa fa-share-nodes"></i>
+                                        </button>
+                                        <button onclick="guardarTarjetaPDF('hs-adv1-5', 'Hora Santa: Adviento 1')" class="action-circle-btn" title="Guardar como PDF">
+                                            <i class="fa fa-file-pdf"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="prayer-body-content">
+                                    <p><span class="rol-guia">Guía:</span> Padre eterno, tú eres la esperanza que indicas en el horizonte de la historia la luz del Salvador, solo tú podías realizar el acontecimiento que se sitúa dentro del tiempo y, al mismo tiempo, lo supera.</p>
+                                    <p><span class="rol-todos">Todos:</span> Porque tú eres Dios, que existes antes de todo principio, que no estás limitado ni por el tiempo ni por el espacio, tú eres el que existe, el que es, la plenitud del ser, tu plenitud se manifiesta como Omnipotencia, y esta Omnipotencia es a un tiempo Sabiduría y Amor.</p>
+                                    <p><span class="rol-guia">Guía:</span> Por eso la esperanza verdadera y segura está fundamentada en la fe en ti Dios Amor, Padre misericordioso, que «tanto amaste al mundo que le diste a tu Hijo unigénito» (Jn 3, 16), para que los hombres, y con ellos todas las criaturas, puedan tener vida en abundancia (cf. Jn 10, 10).</p>
+                                    <p><span class="rol-todos">Todos:</span> En ti Dios yo me confío para siempre jamás. Tú nos responderás, como es debido, con maravillas, Dios Salvador nuestro, esperanza de las tierras lejanas y de las islas de ultramar. (Salmo 65,6)</p>
+                                    <p><span class="rol-guia">Guía:</span> Dios Padre tú traes la esperanza a los hombres y a las naciones, cuantos la han perdido desde hace mucho tiempo: tu esperanza nos hará vivir en paz y con seguridad. (El Padre le habla a sus hijos)</p>
+                                    <p><span class="rol-todos">Todos:</span> Padre de nombre Soy Yo, eres esperanza, revitaliza en toda la Iglesia Católica el espíritu del Adviento, para que la humanidad entera se vuelva a poner en camino hacia Belén, donde nació tu hijo Jesús porque de nuevo vendrá a visitarnos cual sol naciente (cf. Lc 1, 78).</p>
+                                    <p><span class="rol-guia">Guía:</span> Yahvé te alabaré por todo lo que has hecho, tu Nombre será siempre mi esperanza, porque eres bueno, Señor, con los que te aman. Amén. (Salmo 52,11)</p>
+                                </div>
+                            </article>
+
+                            <!-- BLOQUE 6: SALMO RESPONSORIAL 80 -->
+                            <article id="hs-adv1-6" class="prayer-oval-card">
+                                <div class="prayer-card-header">
+                                    <h2>SALMO RESPONSORIAL 80</h2>
+                                    <div class="prayer-card-actions">
+                                        <button onclick="compartirTarjeta('hs-adv1-6', 'Hora Santa: Adviento 1')" class="action-circle-btn" title="Compartir sección">
+                                            <i class="fa fa-share-nodes"></i>
+                                        </button>
+                                        <button onclick="guardarTarjetaPDF('hs-adv1-6', 'Hora Santa: Adviento 1')" class="action-circle-btn" title="Guardar como PDF">
+                                            <i class="fa fa-file-pdf"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="prayer-body-content">
+                                    <p><span class="rol-guia">Guía:</span> Pastor de Israel, escucha, tú que guías a José como un rebaño; tú que estás sentado entre querubes, resplandece ante Efraím, Benjamín y Manasés; ¡despierta tu poderío, y ven en nuestro auxilio! ¡Oh Dios, haznos volver, y que brille tu rostro, para que seamos salvos!</p>
+                                    <p><span class="rol-todos">Todos:</span> Señor, Dios nuestro, restáuranos, que brille tu rostro y nos salve.</p>
+                                    <p><span class="rol-guia">Guía:</span> ¿Hasta cuándo, oh Yahveh Dios Sebaot, estarás airado contra la plegaria de tu pueblo? Les das a comer un pan de llanto, les haces beber lágrimas al triple; habladuría nos haces de nuestros convecinos, y nuestros enemigos se burlan de nosotros.</p>
+                                    <p><span class="rol-todos">Todos:</span> Señor, Dios nuestro, restáuranos, que brille tu rostro y nos salve.</p>
+                                    <p><span class="rol-guia">Guía:</span> ¡Oh Dios Sebaot, haznos volver, y brille tu rostro, para que seamos salvos! Una viña de Egipto arrancaste, expulsaste naciones para plantarla a ella, le preparaste el suelo, y echó raíces y llenó la tierra.</p>
+                                    <p><span class="rol-todos">Todos:</span> Señor, Dios nuestro, restáuranos, que brille tu rostro y nos salve.</p>
+                                    <p><span class="rol-guia">Guía:</span> Su sombra cubría las montañas, sus pámpanos los cedros de Dios; extendía sus sarmientos hasta el mar, hasta el Río sus renuevos. ¿Por qué has destrozado sus cercos? Cualquier transeúnte saca racimos,</p>
+                                    <p><span class="rol-todos">Todos:</span> Señor, Dios nuestro, restáuranos, que brille tu rostro y nos salve.</p>
+                                    <p><span class="rol-guia">Guía:</span> el jabalí salvaje la devaste, y la pele el ganado de los campos? ¡Oh Dios Sebaot, vuélvete ya, desde los cielos mira y ve, visita a esta viña, cuídala, a ella, la que plantó tu diestra! ¡Los que fuego le prendieron, cual basura, a la amenaza de tu faz perezcan!</p>
+                                    <p><span class="rol-todos">Todos:</span> Señor, Dios nuestro, restáuranos, que brille tu rostro y nos salve.</p>
+                                    <p><span class="rol-guia">Guía:</span> Esté tu mano sobre el hombre de tu diestra, sobre el hijo de Adán que para ti fortaleciste. Ya no volveremos a apartarnos de ti; nos darás vida y tu nombre invocaremos. ¡Oh Yahveh, Dios Sebaot, haznos volver, y que brille tu rostro, para que seamos salvos!</p>
+                                    <p><span class="rol-todos">Todos:</span> Señor, Dios nuestro, restáuranos, que brille tu rostro y nos salve. Gloria al Padre, al Hijo y al Espíritu Santo, como era en el principio ahora y siempre por los siglos de los siglos. Amén.</p>
+                                </div>
+                            </article>
+
+                            <!-- BLOQUE 7: ORACIÓN A CRISTO EN EL ADVIENTO -->
+                            <article id="hs-adv1-7" class="prayer-oval-card">
+                                <div class="prayer-card-header">
+                                    <h2>ORACIÓN A CRISTO EN EL ADVIENTO</h2>
+                                    <div class="prayer-card-actions">
+                                        <button onclick="compartirTarjeta('hs-adv1-7', 'Hora Santa: Adviento 1')" class="action-circle-btn" title="Compartir sección">
+                                            <i class="fa fa-share-nodes"></i>
+                                        </button>
+                                        <button onclick="guardarTarjetaPDF('hs-adv1-7', 'Hora Santa: Adviento 1')" class="action-circle-btn" title="Guardar como PDF">
+                                            <i class="fa fa-file-pdf"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="prayer-body-content">
+                                    <p><span class="rol-guia">Guía:</span> La esperanza cristiana está inseparablemente unida al conocimiento del rostro de Dios, el rostro que tú Jesús, Hijo unigénito, nos revelaste con tu encarnación, con tu vida terrena y tu predicación, y sobre todo con tu muerte y resurrección.</p>
+                                    <p><span class="rol-todos">Todos:</span> Jesús, tu Padre celestial eligió a María, Virgen de la espera y Madre de la esperanza para preparar tu venida al mundo terrenal.</p>
+                                    <p><span class="rol-guia">Guía:</span> Cristo tu segunda venida es la esperanza que el hombre alberga en un futuro abierto a la eternidad de Dios Padre.</p>
+                                    <p><span class="rol-todos">Todos:</span> Divino Salvador, reaviva la esperanza de tu vuelta gloriosa al final de los tiempos ya que «Aquel día brillará una gran luz», «vendrás Señor con toda tu gloria». Esta luz, que proviene de Dios, ya se ha manifestado en la plenitud de los tiempos. Porque Jesucristo eres «Dios de Dios y Luz de Luz». Amén.</p>
+                                </div>
+                            </article>
+
+                            <!-- BLOQUE 8: ORACIÓN AL ESPÍRITU SANTO -->
+                            <article id="hs-adv1-8" class="prayer-oval-card">
+                                <div class="prayer-card-header">
+                                    <h2>ORACIÓN AL ESPÍRITU SANTO EN ADVIENTO</h2>
+                                    <div class="prayer-card-actions">
+                                        <button onclick="compartirTarjeta('hs-adv1-8', 'Hora Santa: Adviento 1')" class="action-circle-btn" title="Compartir sección">
+                                            <i class="fa fa-share-nodes"></i>
+                                        </button>
+                                        <button onclick="guardarTarjetaPDF('hs-adv1-8', 'Hora Santa: Adviento 1')" class="action-circle-btn" title="Guardar como PDF">
+                                            <i class="fa fa-file-pdf"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="prayer-body-content">
+                                    <p><span class="rol-guia">Guía:</span> Espíritu Santo amor del Padre y del Hijo, tú que antes de todo aleteabas por encima de las aguas (Gn 1,2).</p>
+                                    <p><span class="rol-todos">Todos:</span> Tú que hiciste concebir a María, por tu obra y gracia en la anunciación del arcángel Gabriel (Lc 1,35).</p>
+                                    <p><span class="rol-guia">Guía:</span> Tú que nos recuerdas la predicación de Jesús. A la petición precisa de los discípulos: "Señor, enséñanos a orar", respondió animándolos a dirigirse a Dios con el dulce nombre de "Padre" (cf. Lc 11, 1-4).</p>
+                                    <p><span class="rol-todos">Todos:</span> Sí, ¡Dios es nuestro Padre! Yahveh, es nuestro Padre, su nombre es «El que nos rescata» desde siempre. (Isaías 63,16)</p>
+                                    <p><span class="rol-guia">Guía:</span> Tú el esposo de María, la humilde Virgen de Nazaret, elegida por Dios Padre para convertirse en la Madre del Redentor, haz fructuosa nuestra espera orante y vigilante del Redentor.</p>
+                                    <p><span class="rol-todos">Todos:</span> Tú que haces que la Iglesia actualice esta espera del Mesías: participando en la larga preparación de la primera venida del Salvador, los fieles renuevan el ardiente deseo de su segunda Venida (cf. Ap 22, 17). (CIC 524)</p>
+                                    <p><span class="rol-guia">Guía:</span> Espíritu Santo recuérdanos todo lo que Jesús nos enseñó, para estar preparados para que cuando Él regrese con toda su gloria y devuelva el reino a su Padre, podamos estar entre el número de los elegidos. Amén.</p>
+                                </div>
+                            </article>
+
+                            <!-- BLOQUE 9: LITURGIA CELESTIAL -->
+                            <article id="hs-adv1-9" class="prayer-oval-card">
+                                <div class="prayer-card-header">
+                                    <h2>LITURGIA CELESTIAL</h2>
+                                    <div class="prayer-card-actions">
+                                        <button onclick="compartirTarjeta('hs-adv1-9', 'Hora Santa: Adviento 1')" class="action-circle-btn" title="Compartir sección">
+                                            <i class="fa fa-share-nodes"></i>
+                                        </button>
+                                        <button onclick="guardarTarjetaPDF('hs-adv1-9', 'Hora Santa: Adviento 1')" class="action-circle-btn" title="Guardar como PDF">
+                                            <i class="fa fa-file-pdf"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="prayer-body-content">
+                                    <p><span class="rol-guia">Guía:</span> Los cuatro Vivientes tienen cada uno seis alas, están llenos de ojos todo alrededor y por dentro, y repiten sin descanso día y noche:</p>
+                                    <p><span class="rol-todos">Todos:</span> «Santo, Santo, Santo, Señor, Dios Todopoderoso, "Aquel que era, que es y que va a venir".». (Ap 4,8)</p>
+                                    <p><span class="rol-guia">Guía:</span> Los veinticuatro Ancianos se postran ante el que está sentado en el trono y adoran al que vive por los siglos de los siglos, y arrojan sus coronas delante del trono diciendo: (Ap 4,10)</p>
+                                    <p><span class="rol-todos">Todos:</span> «Eres digno, Señor y Dios nuestro, de recibir la gloria, el honor y el poder, porque tú has creado el universo; por tu voluntad, no existía y fue creado.». (Ap 4,11)</p>
+                                    <p><span class="rol-guia">Guía:</span> De parte de Jesucristo, el Testigo fiel, el Primogénito de entre los muertos, el Príncipe de los reyes de la tierra. Al que nos ama y nos ha lavado con su sangre de nuestros pecados,</p>
+                                    <p><span class="rol-todos">Todos:</span> Y ha hecho de nosotros un Reino de Sacerdotes para su Dios y Padre, a él la gloria y el poder por los siglos de los siglos. Amén.</p>
+                                    <p><span class="rol-guia">Guía:</span> Mirad, viene acompañado de nubes: todo ojo le verá, hasta los que le traspasaron, y por él harán duelo todas las razas de la tierra. Sí. Amén. (Ap 1,5-7)</p>
+                                    <p><span class="rol-guia">Guía:</span> Y decían con fuerte voz:</p>
+                                    <p><span class="rol-todos">Todos:</span> «Digno es el Cordero degollado de recibir el poder, la riqueza, la sabiduría, la fuerza, el honor, la gloria y la alabanza.» (Ap 5,12)</p>
+                                    <p><span class="rol-guia">Guía:</span> Y toda criatura, del cielo, de la tierra, de debajo de la tierra y del mar, y todo lo que hay en ellos, oí que respondían:</p>
+                                    <p><span class="rol-todos">Todos:</span> «Al que está sentado en el trono y al Cordero, alabanza, honor, gloria y potencia por los siglos de los siglos.» Amén. (Ap 5,13)</p>
+                                </div>
+                            </article>
+
+                            <!-- BLOQUE 10: BENEDICTO XVI -->
+                            <article id="hs-adv1-10" class="prayer-oval-card">
+                                <div class="prayer-card-header">
+                                    <h2>CATEQUESIS DE BENEDICTO XVI: MARANA THA</h2>
+                                    <div class="prayer-card-actions">
+                                        <button onclick="compartirTarjeta('hs-adv1-10', 'Hora Santa: Adviento 1')" class="action-circle-btn" title="Compartir sección">
+                                            <i class="fa fa-share-nodes"></i>
+                                        </button>
+                                        <button onclick="guardarTarjetaPDF('hs-adv1-10', 'Hora Santa: Adviento 1')" class="action-circle-btn" title="Guardar como PDF">
+                                            <i class="fa fa-file-pdf"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="prayer-body-content">
+                                    <p><span class="rol-guia">Guía:</span> De hecho, acerca de esta oración del Marana tha nos habla Benedicto XVI en su Audiencia General del miércoles 23 de agosto de 2006:</p>
+                                    <p>"Precisamente por esto, san Juan, el vidente de Patmos, puede concluir su libro con un último deseo, impregnado de ardiente esperanza. Invoca la definitiva venida del Señor: '¡Ven, Señor Jesús!' (Ap 22, 20).</p>
+                                    <p>Es una de las plegarias centrales de la Iglesia naciente, que también san Pablo utiliza en su forma aramea: 'Marana tha'. Esta plegaria, '¡Ven, Señor nuestro!' (1 Co 16, 22) tiene varias dimensiones.</p>
+                                    <p>Desde luego, implica ante todo la espera de la victoria definitiva del Señor, de la nueva Jerusalén, del Señor que viene y transforma el mundo.</p>
+                                    <p>Pero, al mismo tiempo, es también una oración eucarística: '¡Ven, Jesús, ahora!'. Y Jesús viene, anticipa su llegada definitiva. De este modo, con alegría, decimos al mismo tiempo: '¡Ven ahora y ven de manera definitiva!'.</p>
+                                    <p>Esta oración tiene también un tercer significado: 'Ya has venido, Señor. Estamos seguros de tu presencia entre nosotros. Para nosotros es una experiencia gozosa. Pero, ¡ven de manera definitiva!'. Así, con san Pablo, con el vidente de Patmos, con la cristiandad naciente, oremos también nosotros: '¡Ven, Jesús! ¡Ven y transforma el mundo! ¡Ven ya, hoy, y que triunfe la paz!'. Amén."</p>
+                                </div>
+                            </article>
+
+                            <!-- BLOQUE 11: MARANA THA Y RESERVA -->
+                            <article id="hs-adv1-11" class="prayer-oval-card">
+                                <div class="prayer-card-header">
+                                    <h2>MARANA THA Y RESERVA</h2>
+                                    <div class="prayer-card-actions">
+                                        <button onclick="compartirTarjeta('hs-adv1-11', 'Hora Santa: Adviento 1')" class="action-circle-btn" title="Compartir sección">
+                                            <i class="fa fa-share-nodes"></i>
+                                        </button>
+                                        <button onclick="guardarTarjetaPDF('hs-adv1-11', 'Hora Santa: Adviento 1')" class="action-circle-btn" title="Guardar como PDF">
+                                            <i class="fa fa-file-pdf"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="prayer-body-content">
+                                    <p><span class="rol-guia">Guía:</span> Estando luego sentado en el monte de los Olivos, se acercaron a él en privado sus discípulos, y le dijeron: «Dinos cuándo sucederá eso, y cuál será la señal de tu venida y del fin del mundo.» (Mt 24,3)<br>
+                                    <span class="rol-todos">Todos:</span> Marana Tha "Ven, Señor Jesús".</p>
+
+                                    <p><span class="rol-guia">Guía:</span> Porque como el relámpago sale por oriente y brilla hasta occidente, así será la venida del Hijo del hombre. (Mt 24,27)<br>
+                                    <span class="rol-todos">Todos:</span> Marana Tha "Ven, Señor Jesús".</p>
+
+                                    <p><span class="rol-guia">Guía:</span> «Velad, pues, porque no sabéis qué día vendrá vuestro Señor.» (Mt 24,42)<br>
+                                    <span class="rol-todos">Todos:</span> Marana Tha "Ven, Señor Jesús".</p>
+
+                                    <p><span class="rol-guia">Guía:</span> Como en los días de Noé, así será la venida del Hijo del hombre. Porque como en los días que precedieron al diluvio, comían, bebían, tomaban mujer o marido, hasta el día en que entró Noé en el arca, y no se dieron cuenta hasta que vino el diluvio y los arrastró a todos, así será también la venida del Hijo del hombre. (Mt 24,37-39)<br>
+                                    <span class="rol-todos">Todos:</span> Marana Tha "Ven, Señor Jesús".</p>
+
+                                    <p><span class="rol-guia">Guía:</span> Por eso, también vosotros estad preparados, porque en el momento que no penséis, vendrá el Hijo del hombre. (Mt 24,44)<br>
+                                    <span class="rol-todos">Todos:</span> Marana Tha "Ven, Señor Jesús".</p>
+
+                                    <p><span class="rol-guia">Guía:</span> Y entonces verán al Hijo del hombre que viene entre nubes con gran poder y gloria; entonces enviará a los ángeles y reunirá de los cuatro vientos a sus elegidos, desde el extremo de la tierra hasta el extremo del cielo. (Mc 13,26-27)<br>
+                                    <span class="rol-todos">Todos:</span> Marana Tha "Ven, Señor Jesús".</p>
+
+                                    <p><span class="rol-guia">Guía:</span> Y entonces verán venir al Hijo del hombre en una nube con gran poder y gloria. (Lc 21,27)<br>
+                                    <span class="rol-todos">Todos:</span> Dios Padre todopoderoso, que tu presencia brille en lo alto y nos ilumine como lo ha hecho desde siempre, envía la luz de tu hijo Jesús por segunda vez, para que así venga tu reino y podamos cantarte en la eternidad: Santo, Santo, Santo, Señor, Dios Todopoderoso, "Aquel que era, que es y que va a venir". Amén. (Ap 4,8)</p>
+
+                                    <p class="nota-liturgica">Para terminar esta Hora Santa oremos la oración que Jesús nos ha enseñado: Padre nuestro...<br>
+                                    Bendición con el Santísimo y reserva.<br>
+                                    Canto final: Padre de misericordia (Adviento).</p>
+                                </div>
+                            </article>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- VISTA 5: CANTOS                            -->
+    <!-- ========================================== -->
+    <section id="vista-cantos" class="section-view">
+        <div class="section-banner" style="background-image: url('cantos.jpg');">
+            <div class="section-banner-content">
+                <h1>Cantos</h1>
+                <p>Alabanza y Glorificación</p>
+            </div>
+        </div>
+        <div class="article-container">
+            <button onclick="mostrarVista('inicio')" class="back-btn"><i class="fa fa-arrow-left"></i> Volver al Inicio</button>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- VISTA 6: ROSARIO                           -->
+    <!-- ========================================== -->
+    <section id="vista-rosario" class="section-view">
+        <div class="section-banner" style="background-image: url('rosario.jpeg');">
+            <div class="section-banner-content">
+                <h1>Rosario</h1>
+                <p>Guía de Recitación.</p>
+            </div>
+        </div>
+        <div class="article-container">
+            <button onclick="mostrarVista('inicio')" class="back-btn"><i class="fa fa-arrow-left"></i> Volver al Inicio</button>
+        </div>
+    </section>
+
+    <!-- HOJA EXCLUSIVA DE IMPRESIÓN / PDF -->
+    <div id="print-pdf-sheet">
+        <div class="pdf-top-header">
+            <div class="pdf-site-title">DIOS PADRE</div>
+            <div id="pdf-subtitulo-seccion" class="pdf-site-subtitle">Teología Básica de Dios Padre</div>
+        </div>
+
+        <div class="pdf-emblem-wrap">
+            <img src="logo.jpg" alt="Dios Padre">
+        </div>
+
+        <div class="pdf-prayer-main">
+            <div id="pdf-titulo-oracion" class="pdf-prayer-title"></div>
+            <div id="pdf-cuerpo-oracion" class="pdf-prayer-body"></div>
+        </div>
+
+        <div class="pdf-bottom-footer">
+            <div class="pdf-socials">
+                <span><i class="fab fa-youtube"></i> YouTube: Dios Padre (@diospadre-soy-yo)</span>
+                <span><i class="fab fa-facebook"></i> Facebook: Dios Padre</span>
+            </div>
+            <div class="pdf-url">https://diospadre.github.io/DiosPadre/</div>
+        </div>
+    </div>
+
+    <!-- PIE DE PÁGINA (FOOTER) -->
+    <footer>
+        <div class="copyright">
+            © 2026. Dios Padre.
+        </div>
+
+        <div class="social-container">
+            <span>Síguenos en:</span>
+            <a href="https://youtube.com/@diospadre-soy-yo?si=RmNq2xoDpDnk9uEl" target="_blank" class="social-link">
+                <i class="fab fa-youtube"></i> Dios Padre
+            </a>
+            <a href="https://www.facebook.com/share/19pRTYAUc1/" target="_blank" class="social-link">
+                <i class="fab fa-facebook"></i> Dios Padre
+            </a>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script>
+        function mostrarVista(seccion) {
+            const vistas = document.querySelectorAll('.section-view');
+            vistas.forEach(vista => vista.classList.remove('active'));
+
+            const vistaActiva = document.getElementById('vista-' + seccion);
+            if (vistaActiva) {
+                vistaActiva.classList.add('active');
+            }
+
+            const enlaces = document.querySelectorAll('.nav-links a');
+            enlaces.forEach(enlace => enlace.classList.remove('active-link'));
+            
+            const enlaceActivo = document.getElementById('nav-' + seccion);
+            if (enlaceActivo) {
+                enlaceActivo.classList.add('active-link');
+            }
+
+            /* Compactar el menú cuando se entra a cualquier apartado fuera de Inicio */
+            const nav = document.getElementById('main-nav');
+            if (nav) {
+                nav.classList.remove('menu-open');
+                if (seccion === 'inicio') {
+                    nav.classList.remove('nav-compact');
+                } else {
+                    nav.classList.add('nav-compact');
+                }
+            }
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function toggleMenuCompacto() {
+            const nav = document.getElementById('main-nav');
+            if (nav) {
+                nav.classList.toggle('menu-open');
+            }
+        }
+
+        function cambiarPestana(evento, idSeccion, idPestana) {
+            const contenidos = document.querySelectorAll('#' + idSeccion + ' .tab-content');
+            contenidos.forEach(c => c.classList.remove('active'));
+
+            const botones = document.querySelectorAll('#' + idSeccion + ' .tab-btn');
+            botones.forEach(b => b.classList.remove('active'));
+
+            const pestanaActiva = document.getElementById(idPestana);
+            if (pestanaActiva) {
+                pestanaActiva.classList.add('active');
+            }
+            evento.currentTarget.classList.add('active');
+        }
+
+        function irAElemento(idElemento) {
+            const elemento = document.getElementById(idElemento);
+            if (elemento) {
+                elemento.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
+        /* --- MENÚ NATIVO DE COMPARTIR TARJETA INDIVIDUAL --- */
+        async function compartirTarjeta(idTarjeta, categoria) {
+            const tarjeta = document.getElementById(idTarjeta);
+            if (!tarjeta) return;
+
+            const titulo = tarjeta.querySelector('h2').innerText;
+            const texto = tarjeta.querySelector('.prayer-body-content').innerText.trim();
+            const urlPagina = "https://diospadre.github.io/DiosPadre/";
+            const mensajeCompleto = `${titulo} (${categoria}) — Dios Padre\n\n${texto}\n\nVisita nuestra página: ${urlPagina}`;
+
+            if (navigator.share) {
+                try {
+                    await navigator.share({
+                        title: `${titulo} - Dios Padre`,
+                        text: mensajeCompleto,
+                        url: urlPagina
+                    });
+                } catch (err) {
+                    // El usuario canceló el menú
+                }
+            } else if (navigator.clipboard) {
+                await navigator.clipboard.writeText(mensajeCompleto);
+                alert("¡Contenido copiado al portapapeles! Ya puedes pegarlo y compartirlo donde desees.");
+            }
+        }
+
+        /* --- GUARDAR TARJETA INDIVIDUAL COMO PDF --- */
+        function guardarTarjetaPDF(idTarjeta, categoria) {
+            const tarjeta = document.getElementById(idTarjeta);
+            if (!tarjeta) return;
+
+            const titulo = tarjeta.querySelector('h2').innerText;
+            const cuerpoHTML = tarjeta.querySelector('.prayer-body-content').innerHTML;
+
+            document.getElementById('pdf-subtitulo-seccion').innerText = "Teología Básica de Dios Padre — " + categoria;
+            document.getElementById('pdf-titulo-oracion').innerText = titulo;
+            document.getElementById('pdf-cuerpo-oracion').innerHTML = cuerpoHTML;
+
+            const tituloOriginal = document.title;
+            document.title = titulo + " - Dios Padre";
+            window.print();
+            document.title = tituloOriginal;
+        }
+
+        /* --- COMPARTIR HORA SANTA COMPLETA --- */
+        async function compartirHoraSantaCompleta(idTab, tituloHoraSanta) {
+            const contenedor = document.getElementById(idTab);
+            if (!contenedor) return;
+
+            const tarjetas = contenedor.querySelectorAll('.prayer-oval-card');
+            let textoCompleto = `${tituloHoraSanta.toUpperCase()} — Dios Padre\n\n`;
+
+            tarjetas.forEach(tarjeta => {
+                const subtitulo = tarjeta.querySelector('h2').innerText;
+                const contenido = tarjeta.querySelector('.prayer-body-content').innerText.trim();
+                textoCompleto += `--- ${subtitulo} ---\n${contenido}\n\n`;
+            });
+
+            const urlPagina = "https://diospadre.github.io/DiosPadre/";
+            textoCompleto += `Más recursos en: ${urlPagina}`;
+
+            if (navigator.share) {
+                try {
+                    await navigator.share({
+                        title: `${tituloHoraSanta} - Dios Padre`,
+                        text: textoCompleto,
+                        url: urlPagina
+                    });
+                } catch (err) {
+                    // El usuario canceló
+                }
+            } else if (navigator.clipboard) {
+                await navigator.clipboard.writeText(textoCompleto);
+                alert("¡Hora Santa completa copiada al portapapeles!");
+            }
+        }
+
+        /* --- GUARDAR HORA SANTA COMPLETA COMO PDF --- */
+        function guardarHoraSantaCompletaPDF(idTab, tituloHoraSanta) {
+            const contenedor = document.getElementById(idTab);
+            if (!contenedor) return;
+
+            const tarjetas = contenedor.querySelectorAll('.prayer-oval-card');
+            let htmlCompleto = "";
+
+            tarjetas.forEach(tarjeta => {
+                const subtitulo = tarjeta.querySelector('h2').innerText;
+                const contenidoHTML = tarjeta.querySelector('.prayer-body-content').innerHTML;
+                htmlCompleto += `<div class="subtitulo-seccion" style="border-bottom: 1px solid #F4D489; padding-bottom: 3px; margin-top: 14px;">${subtitulo}</div>` + contenidoHTML;
+            });
+
+            document.getElementById('pdf-subtitulo-seccion').innerText = "Teología Básica de Dios Padre — Horas Santas";
+            document.getElementById('pdf-titulo-oracion').innerText = tituloHoraSanta;
+            document.getElementById('pdf-cuerpo-oracion').innerHTML = htmlCompleto;
+
+            const tituloOriginal = document.title;
+            document.title = tituloHoraSanta + " - Dios Padre";
+            window.print();
+            document.title = tituloOriginal;
+        }
+    </script>
+
+</body>
+</html>
