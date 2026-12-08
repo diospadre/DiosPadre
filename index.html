@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dios Padre - Teología Básica de Dios Padre</title>
-    <!-- Iconos para búsqueda y redes sociales -->
+    <!-- Iconos para búsqueda, impresora y redes sociales -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         :root {
@@ -26,7 +26,7 @@
             font-family: 'Georgia', serif;
             background-color: var(--color-fondo);
             color: var(--color-texto);
-            line-height: 1.7;
+            line-height: 1.65;
             display: flex;
             flex-direction: column;
             min-height: 100vh;
@@ -113,10 +113,10 @@
             color: #777;
         }
 
-        /* --- SECCIÓN PORTADA (EFECTO PARALLAX) --- */
+        /* --- SECCIÓN PORTADA CON GIF --- */
         .hero-parallax {
             height: 80vh;
-            background-image: url('portada.jpg');
+            background-image: url('portada.gif');
             background-attachment: fixed;
             background-position: center;
             background-repeat: no-repeat;
@@ -285,8 +285,8 @@
         }
 
         .section-banner {
-            height: 42vh;
-            min-height: 280px;
+            height: 38vh;
+            min-height: 250px;
             background-position: center;
             background-size: cover;
             background-repeat: no-repeat;
@@ -314,14 +314,14 @@
 
         .section-banner-content h1 {
             color: #ffffff;
-            font-size: 2.8rem;
+            font-size: 2.6rem;
             text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
             margin-bottom: 0.4rem;
         }
 
         .section-banner-content p {
             color: var(--color-secundario-2);
-            font-size: 1.2rem;
+            font-size: 1.15rem;
             font-style: italic;
             font-weight: bold;
             text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
@@ -340,7 +340,7 @@
 
         .article-container p {
             margin-bottom: 1.5rem;
-            font-size: 1.05rem;
+            font-size: 0.96rem;
             color: #333;
             text-align: justify;
         }
@@ -352,9 +352,9 @@
             background-color: var(--color-primario-1);
             color: #ffffff;
             text-decoration: none;
-            padding: 0.6rem 1.2rem;
+            padding: 0.55rem 1.1rem;
             border-radius: 6px;
-            font-size: 0.9rem;
+            font-size: 0.85rem;
             font-weight: bold;
             margin-bottom: 1.5rem;
             cursor: pointer;
@@ -367,40 +367,34 @@
             background-color: var(--color-primario-2);
         }
 
-        /* --- ESTILOS ESPECÍFICOS PARA ORACIONES (FONDO ESTÁTICO + PESTAÑAS + TARJETAS OVALADAS) --- */
-        .oraciones-fixed-bg {
-            background-image: url('cantos.jpg');
-            background-attachment: fixed;
-            background-position: center top;
-            background-repeat: no-repeat;
-            background-size: contain;
-            background-color: #1c3a59;
+        /* --- ESTILOS ESPECÍFICOS PARA ORACIONES --- */
+        .oraciones-clean-bg {
+            background-color: #eef3f8;
             padding: 2.5rem 1.5rem 4rem 1.5rem;
         }
 
         .oraciones-wrapper {
-            max-width: 920px;
+            max-width: 900px;
             margin: 0 auto;
         }
 
-        /* Diseño de pestañas estilo carpeta */
         .tabs-header {
             display: flex;
             flex-wrap: wrap;
             gap: 6px;
-            padding-left: 12px;
+            padding-left: 14px;
         }
 
         .tab-btn {
-            background-color: #16304b;
+            background-color: #193552;
             color: #dce6f1;
             border: 2px solid var(--color-secundario-1);
             border-bottom: none;
             border-top-left-radius: 12px;
             border-top-right-radius: 12px;
-            padding: 0.75rem 1.5rem;
+            padding: 0.7rem 1.4rem;
             font-family: 'Georgia', serif;
-            font-size: 0.95rem;
+            font-size: 0.88rem;
             font-weight: bold;
             letter-spacing: 0.5px;
             cursor: pointer;
@@ -413,21 +407,19 @@
         }
 
         .tab-btn.active {
-            background-color: var(--color-primario-1);
-            color: var(--color-secundario-2);
+            background-color: #ffffff;
+            color: var(--color-primario-1);
             border-color: var(--color-secundario-1);
             position: relative;
             z-index: 2;
         }
 
-        /* Cuerpo principal de la pestaña */
         .tab-body-panel {
-            background: rgba(37, 74, 110, 0.86);
-            backdrop-filter: blur(5px);
+            background-color: #ffffff;
             border: 2px solid var(--color-secundario-1);
             border-radius: 16px;
-            padding: 2.2rem;
-            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+            padding: 2.2rem 2.5rem;
+            box-shadow: 0 6px 20px rgba(37, 74, 110, 0.08);
         }
 
         .tab-content {
@@ -439,70 +431,122 @@
             animation: fadeIn 0.3s ease-in-out;
         }
 
-        .intro-box {
-            background: rgba(255, 255, 255, 0.92);
-            border-radius: 26px;
-            padding: 1.8rem 2.2rem;
-            margin-bottom: 2.2rem;
-            border-left: 6px solid var(--color-primario-2);
-            box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+        .intro-plain {
+            margin-bottom: 1.5rem;
+            padding: 0 0.3rem;
         }
 
-        .intro-box h3 {
-            color: var(--color-primario-2);
-            font-size: 1.35rem;
-            margin-bottom: 0.8rem;
-            text-transform: uppercase;
-        }
-
-        .intro-box p {
+        .intro-plain p {
             color: #2b2b2b;
-            font-size: 1.02rem;
-            margin-bottom: 0.9rem;
+            font-size: 0.94rem;
+            line-height: 1.7;
+            margin-bottom: 0.95rem;
             text-align: justify;
         }
 
-        .intro-box p:last-child {
-            margin-bottom: 0;
+        .prayer-index {
+            list-style: none;
+            margin: 1.2rem 0 2.4rem 0;
+            padding: 1.1rem 1.5rem;
+            background-color: #f4f8fc;
+            border-left: 4px solid var(--color-primario-2);
+            border-radius: 8px;
+            display: flex;
+            flex-direction: column;
+            gap: 0.55rem;
         }
 
-        /* Lista vertical de recuadros ovalados para cada oración */
+        .prayer-index li a {
+            color: var(--color-primario-1);
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.9rem;
+            letter-spacing: 0.4px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            cursor: pointer;
+            transition: color 0.2s, transform 0.2s;
+        }
+
+        .prayer-index li a i {
+            color: var(--color-primario-2);
+            font-size: 0.75rem;
+        }
+
+        .prayer-index li a:hover {
+            color: var(--color-primario-2);
+            transform: translateX(4px);
+        }
+
         .prayers-stack {
             display: flex;
             flex-direction: column;
-            gap: 1.8rem;
+            gap: 1.6rem;
         }
 
         .prayer-oval-card {
-            background: rgba(255, 255, 255, 0.90);
-            backdrop-filter: blur(6px);
-            border-radius: 32px;
-            padding: 2rem 2.5rem;
-            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.16);
-            border: 1px solid rgba(244, 212, 137, 0.8);
-            transition: transform 0.25s ease;
+            background: rgba(248, 250, 252, 0.92);
+            border-radius: 30px;
+            padding: 1.8rem 2.3rem;
+            box-shadow: 0 4px 14px rgba(37, 74, 110, 0.08);
+            border: 1px solid rgba(167, 128, 45, 0.38);
+            scroll-margin-top: 90px;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
         }
 
         .prayer-oval-card:hover {
-            transform: translateY(-3px);
-            background: rgba(255, 255, 255, 0.95);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 18px rgba(37, 74, 110, 0.13);
+            background: #ffffff;
         }
 
-        .prayer-oval-card h2 {
-            color: var(--color-primario-2);
-            font-size: 1.45rem;
-            margin-bottom: 1rem;
-            letter-spacing: 0.5px;
+        .prayer-card-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
             border-bottom: 2px solid var(--color-secundario-2);
-            padding-bottom: 0.4rem;
-            display: inline-block;
+            padding-bottom: 0.45rem;
+            margin-bottom: 1rem;
+        }
+
+        .prayer-card-header h2 {
+            color: var(--color-primario-2);
+            font-size: 1.25rem;
+            letter-spacing: 0.5px;
+            margin: 0;
+        }
+
+        .print-pdf-btn {
+            background-color: #ffffff;
+            color: var(--color-primario-1);
+            border: 1.5px solid var(--color-secundario-1);
+            border-radius: 50%;
+            width: 38px;
+            height: 38px;
+            min-width: 38px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.06);
+        }
+
+        .print-pdf-btn:hover {
+            background-color: var(--color-primario-1);
+            color: var(--color-secundario-2);
+            border-color: var(--color-primario-1);
+            transform: scale(1.08);
         }
 
         .prayer-oval-card p {
-            color: #222222;
-            font-size: 1.04rem;
-            line-height: 1.8;
-            margin-bottom: 0.9rem;
+            color: #262626;
+            font-size: 0.94rem;
+            line-height: 1.72;
+            margin-bottom: 0.85rem;
             text-align: justify;
         }
 
@@ -566,6 +610,119 @@
             color: var(--color-primario-2);
         }
 
+        /* --- CONTENEDOR EXCLUSIVO PARA IMPRESIÓN / PDF --- */
+        #print-pdf-sheet {
+            display: none;
+        }
+
+        @media print {
+            @page {
+                size: letter;
+                margin: 1.4cm 1.8cm;
+            }
+
+            body {
+                background: #ffffff !important;
+                color: #000000 !important;
+            }
+
+            nav, main, section, footer {
+                display: none !important;
+            }
+
+            #print-pdf-sheet {
+                display: flex !important;
+                flex-direction: column;
+                justify-content: space-between;
+                min-height: 94vh;
+                text-align: center;
+                font-family: 'Georgia', serif;
+            }
+
+            .pdf-top-header {
+                margin-bottom: 0.6rem;
+            }
+
+            .pdf-site-title {
+                color: #A7802D;
+                font-size: 20pt;
+                font-weight: bold;
+                letter-spacing: 1px;
+                text-transform: uppercase;
+            }
+
+            .pdf-site-subtitle {
+                color: #254A6E;
+                font-size: 10.5pt;
+                font-style: italic;
+            }
+
+            .pdf-emblem-wrap {
+                margin: 0.5rem auto 0.9rem auto;
+            }
+
+            .pdf-emblem-wrap img {
+                width: 195px;
+                height: 195px;
+                object-fit: contain;
+            }
+
+            .pdf-prayer-main {
+                flex-grow: 1;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                text-align: left;
+                padding: 0.5rem 0;
+            }
+
+            .pdf-prayer-title {
+                color: #A7802D;
+                font-size: 15pt;
+                font-weight: bold;
+                text-align: center;
+                margin-bottom: 0.9rem;
+                border-bottom: 1.5px solid #F4D489;
+                padding-bottom: 0.35rem;
+                text-transform: uppercase;
+            }
+
+            .pdf-prayer-body p {
+                font-size: 11.2pt;
+                line-height: 1.62;
+                color: #1a1a1a;
+                margin-bottom: 0.75rem;
+                text-align: justify;
+            }
+
+            .pdf-prayer-body .prayer-verse {
+                white-space: pre-line;
+                text-align: left;
+            }
+
+            .pdf-bottom-footer {
+                border-top: 1.5px solid #254A6E;
+                padding-top: 0.65rem;
+                margin-top: 1rem;
+                font-size: 9.5pt;
+                color: #254A6E;
+            }
+
+            .pdf-bottom-footer .pdf-socials {
+                display: flex;
+                justify-content: center;
+                gap: 24px;
+                font-weight: bold;
+                margin-bottom: 0.25rem;
+                color: #000000;
+            }
+
+            .pdf-bottom-footer .pdf-url {
+                color: #A7802D;
+                font-weight: bold;
+            }
+        }
+
         /* --- MEDIA QUERIES PARA ADAPTABILIDAD EN CELULARES --- */
         @media (max-width: 768px) {
             nav {
@@ -609,22 +766,21 @@
                 padding: 1.5rem;
             }
 
-            .oraciones-fixed-bg {
-                background-size: cover;
+            .oraciones-clean-bg {
                 padding: 1.5rem 0.8rem 3rem 0.8rem;
             }
 
             .tab-body-panel {
-                padding: 1.2rem;
+                padding: 1.3rem 1.1rem;
             }
 
-            .intro-box, .prayer-oval-card {
+            .prayer-oval-card {
                 padding: 1.4rem 1.3rem;
                 border-radius: 22px;
             }
 
-            .prayer-oval-card h2 {
-                font-size: 1.25rem;
+            .prayer-card-header h2 {
+                font-size: 1.12rem;
             }
 
             footer {
@@ -668,7 +824,7 @@
     <!-- ========================================== -->
     <main id="vista-inicio" class="section-view active">
         
-        <!-- PORTADA PARALLAX -->
+        <!-- PORTADA PARALLAX CON GIF -->
         <section class="hero-parallax">
             <div class="hero-card">
                 <h1>Dios Padre</h1>
@@ -705,307 +861,4 @@
                         <h3 class="card-title">Material</h3>
                         <div class="card-subtitle">Recursos e imágenes.</div>
                         <p class="card-text">Encuentra material gráfico especializado en explicar el significado de la iconografía de la imagen de Dios Padre.</p>
-                        <button onclick="mostrarVista('material')" class="card-btn">Leer más</button>
-                    </div>
-                </div>
-
-                <!-- TARJETA 3: ORACIONES -->
-                <div class="card-item">
-                    <img src="oraciones.jpeg" alt="Oraciones" class="card-image">
-                    <div class="card-body">
-                        <h3 class="card-title">Oraciones</h3>
-                        <div class="card-subtitle">¿Cómo rendirle un culto a Dios Padre?</div>
-                        <p class="card-text">Una manera de mejorar nuestra relación con aquel que nos creó, es por medio de oraciones. Descubre aquí varios formatos: día santo, semana de adoración, novena bíblica, el mes de Dios Padre, entre otros.</p>
-                        <button onclick="mostrarVista('oraciones')" class="card-btn">Leer más</button>
-                    </div>
-                </div>
-
-                <!-- TARJETA 4: HORAS SANTAS -->
-                <div class="card-item">
-                    <img src="horas-santas.jpg" alt="Horas Santas" class="card-image">
-                    <div class="card-body">
-                        <h3 class="card-title">Horas Santas</h3>
-                        <div class="card-subtitle">Adoración y Contemplación</div>
-                        <p class="card-text">Formato exclusivo para Dios Padre</p>
-                        <button onclick="mostrarVista('horas-santas')" class="card-btn">Leer más</button>
-                    </div>
-                </div>
-
-                <!-- TARJETA 5: CANTOS -->
-                <div class="card-item">
-                    <img src="cantos.jpg" alt="Cantos" class="card-image">
-                    <div class="card-body">
-                        <h3 class="card-title">Cantos</h3>
-                        <div class="card-subtitle">Alabanza y Glorificación</div>
-                        <p class="card-text">Una colección exclusiva de cantos de nuestra autoría dedicados a glorificar la primera persona de la Santísima Trinidad.</p>
-                        <button onclick="mostrarVista('cantos')" class="card-btn">Leer más</button>
-                    </div>
-                </div>
-
-                <!-- TARJETA 6: ROSARIO -->
-                <div class="card-item">
-                    <img src="rosario.jpeg" alt="Rosario de Dios Padre" class="card-image">
-                    <div class="card-body">
-                        <h3 class="card-title">Rosario</h3>
-                        <div class="card-subtitle">Guía de Recitación.</div>
-                        <p class="card-text">Descubre paso a paso cómo rezar el Rosario a Dios Padre, sus cinco misterios, las jaculatorias y las letanías con aprobación eclesiástica.</p>
-                        <button onclick="mostrarVista('rosario')" class="card-btn">Leer más</button>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </main>
-
-    <!-- ========================================== -->
-    <!-- VISTA 1: REVELACIÓN                        -->
-    <!-- ========================================== -->
-    <section id="vista-revelacion" class="section-view">
-        <div class="section-banner" style="background-image: url('revelacion.jpeg');">
-            <div class="section-banner-content">
-                <h1>Revelación</h1>
-                <p>El Padre le habla a sus hijos.</p>
-            </div>
-        </div>
-        <div class="article-container">
-            <button onclick="mostrarVista('inicio')" class="back-btn"><i class="fa fa-arrow-left"></i> Volver al Inicio</button>
-            <!-- Aquí puedes agregar el contenido de Revelación -->
-        </div>
-    </section>
-
-    <!-- ========================================== -->
-    <!-- VISTA 2: MATERIAL                          -->
-    <!-- ========================================== -->
-    <section id="vista-material" class="section-view">
-        <div class="section-banner" style="background-image: url('material.jpeg');">
-            <div class="section-banner-content">
-                <h1>Material</h1>
-                <p>Recursos e imágenes.</p>
-            </div>
-        </div>
-        <div class="article-container">
-            <button onclick="mostrarVista('inicio')" class="back-btn"><i class="fa fa-arrow-left"></i> Volver al Inicio</button>
-            <!-- Aquí puedes agregar el contenido de Material -->
-        </div>
-    </section>
-
-    <!-- ========================================== -->
-    <!-- VISTA 3: ORACIONES (CON PESTAÑAS Y FONDO ESTÁTICO) -->
-    <!-- ========================================== -->
-    <section id="vista-oraciones" class="section-view">
-        <div class="section-banner" style="background-image: url('oraciones.jpeg');">
-            <div class="section-banner-content">
-                <h1>Oraciones</h1>
-                <p>¿Cómo rendirle un culto a Dios Padre?</p>
-            </div>
-        </div>
-
-        <div class="oraciones-fixed-bg">
-            <div class="oraciones-wrapper">
-                <button onclick="mostrarVista('inicio')" class="back-btn"><i class="fa fa-arrow-left"></i> Volver al Inicio</button>
-
-                <!-- PESTAÑAS DE ORACIONES -->
-                <div class="tabs-header">
-                    <button class="tab-btn active" onclick="cambiarPestanaOracion(event, 'tab-manana')">ORACIONES DE LA MAÑANA</button>
-                    <!-- Aquí se agregarán las futuras pestañas (ej. Oraciones de la Noche, Novena, etc.) -->
-                </div>
-
-                <!-- CONTENEDOR DE LA PESTAÑA ACTIVA -->
-                <div class="tab-body-panel">
-                    
-                    <!-- CONTENIDO PESTAÑA 1: ORACIONES DE LA MAÑANA -->
-                    <div id="tab-manana" class="tab-content active">
-                        
-                        <!-- INTRODUCCIÓN -->
-                        <div class="intro-box">
-                            <h3>Introducción</h3>
-                            <p>Es bueno agradecerle a Dios nuestro Padre por un día más de vida, porque despertamos, porque abrimos los ojos, ya que Él nos da otra oportunidad de vivir, de ser felices y hacer felices a las personas que amamos, es otra página en blanco donde podemos escribir las líneas de nuestra historia con tinta de alegría, pero para lograrlo al iniciar el día debemos ponernos en su presencia, para invocarlo como Padre como su hijo Jesús lo hacía y pedirle que nos acompañe a lo largo del día.</p>
-                            <p>Porque si le dedicamos un momento, un minuto de oración a Dios Padre por las mañanas nuestro corazón encontrará paz y nuestro ser las fuerzas para comenzar el nuevo día que nos ha regalado.</p>
-                            <p>Les presentamos estas oraciones de la mañana esperando qué sean de su agrado:</p>
-                        </div>
-
-                        <!-- RECUADROS HORIZONTALES OVALADOS DE CADA ORACIÓN -->
-                        <div class="prayers-stack">
-
-                            <!-- ORACIÓN 1 -->
-                            <article class="prayer-oval-card">
-                                <h2>DELANTE DE TU PRESENCIA</h2>
-                                <p>Padre, gracias por permitirme contemplarte y aunque no soy digno de estar delante de tu presencia, te agradezco por estar aquí y permitirme mirarte, por eso confiando en ti, en tu paciencia, amor y misericordia; me atrevo a dirigir mi mirada hacia ti Padre del cielo, para platicar contigo, decirte mis necesidades y hacerte mis peticiones. Por favor cuida de mi familia, bendice nuestro trabajo, cuida nuestra salud, porque sé Padre mío que siempre estás conmigo.</p>
-                                <p>Padre divino, dulce esperanza de nuestras almas, que tú seas conocido, alabado y amado por todos los hombres.</p>
-                                <p>Padre divino, bondad infinita que se infunde sobre todos los pueblos, que tú seas conocido, alabado y amado por todos los hombres.</p>
-                                <p>Padre divino, roció beneficioso de la humanidad que tú seas conocido, alabado y amado por todos los hombres. Amén</p>
-                            </article>
-
-                            <!-- ORACIÓN 2 -->
-                            <article class="prayer-oval-card">
-                                <h2>PADRE ERES MI AMANECER</h2>
-                                <p class="prayer-verse">Eres mi mañana Padre Dios
-Gracias mi Padre Dios por ser mi amanecer
-Por darle un nuevo día a mi ser
-Por ser el sol de mi corazón
-Te bendigo, porque eres una bendición
-Gracias Padre mío por darme un trabajo
-Con el cual puedo proveer lo necesario
-A mi hogar, a mi familia amada
-Gracias por tu providencia, por lo que nos da, por la comida
-Por la salud que nos brinda, por la ropa que son como tus brazos que nos abrigan,
-Por todo lo que generosamente nos otorgas.
-Gracias Padre mío
-Por tu presencia y compañía,
-Que llenan mi corazón con amor, con fuerza
-Con fe, esperanza y caridad, porque eres mi seguridad
-Padre mío sabes que te necesito, eres como mi respiración, como mi aliento, si tú no estás conmigo, no quiero empezar el día, pero si tú me acompañas, lo iniciaré con tu fuerza, con tu guía, entonces me irá bien
-Y a mi hogar regresaré con bien. Amén</p>
-                            </article>
-
-                            <!-- ORACIÓN 3 -->
-                            <article class="prayer-oval-card">
-                                <h2>LA PRIMERA LUZ DE LA MAÑANA</h2>
-                                <p>Padre celestial está amaneciendo, ya llego la primera luz de la mañana, estoy abriendo mis ojos, pero antes de que ocurriera esto, tú ya estabas conmigo a mi lado como un sol que me anuncia que es un nuevo día, por favor que seas lo primero que vea, ya que el alba antes de aparecer en el horizonte se ilumino contigo y aprendió a brillar de ti, así quiero hacer yo lo mismo, estar delante de tu presencia que brilla con luz propia y contemplar su claridad, porque sé que disipara las dudas y los miedos de comenzar este nuevo día, por eso tengo que agradecerte que estás aquí conmigo, que me has regalado otra día más de vida, que estás haciendo latir mi corazón y en el sonido de sus latidos me recuerdas que tengo todo para ser feliz, familia, salud, trabajo, a alguien por quien luchar, a alguien por quien debo salir al mundo para pelear y regresar a su lado, un motivo para salir adelante, por eso tengo que pedirte ayúdame que hoy todo salga bien, por favor con tu divina mano cuídame en mi camino para llegar a cumplir mis labores, ya que por ti tengo trabajo y aunque a diario me levanto temprano, cansado y con sueño, sabes que lo hago por el amor a las personas que me has dado, porque sé que tú me amas con un amor desmedido, por eso te pido por los amados míos, guárdalos en tu presencia amorosa, e ilumínalos con tu luz para poder ver todos juntos como termina este día. Amén</p>
-                            </article>
-
-                            <!-- ORACIÓN 4 -->
-                            <article class="prayer-oval-card">
-                                <h2>LA MÁS BELLA REALIDAD</h2>
-                                <p>Padre del cielo, ya amaneció pero siento como si apenas me hubiera acostado a dormir, me cuesta tanto levantarme, es que mi mente durante la noche tuvo un pensamiento que me quito la calma, ese problema en mi cabeza solo daba vueltas, por eso en mi cama mi cuerpo no tuvo descanso, no encontró reposo, por esta razón en esta mañana estoy buscando la faz de tu presencia para que a mi alma le des paz y a mi corazón la calma, te busco para que me des fuerzas, ya que no las pude recuperar en la noche con sus sueños, las estrellas que llegaron con la luna no me abrigaron con su luz, por eso con tu presencia que es más bella que todas ellas reconfórtame, ya que es como un lucero matinal que me brinda el calor de su amor haciendo así tranquila la mañana y esta realidad es más bella que cualquier efímero y hermoso sueño. Por todo esto te pido ayúdame, bendíceme, reconfórtame en este día y sé tú mis fuerzas. Amén</p>
-                            </article>
-
-                            <!-- ORACIÓN 5 -->
-                            <article class="prayer-oval-card">
-                                <h2>BENDICIÓN DE ADORACIÓN</h2>
-                                <p>Se abren mis ojos cargados de sueño, se sienten pesados, se cierran y me hacen sentir que necesito más descanso, quiero seguir dormido pero no puedo porque tengo que realizar mis actividades, por eso Padre del cielo abre mis ojos para que seas lo primero que vean y así deseen quedarse abiertos para contemplar la belleza de tu presencia, por favor que tu nombre sea lo primero que pronuncie, que mis palabras sean para invocarte como Padre y así lo primero que mencione sea para ti una bendición de adoración, porque quiero que unas mi mente, corazón y cuerpo con un lazo celestial único y sin igual, ya que necesito salir bien para cumplir con mis deberes, tal vez no tenga fuerzas ni ganas, pero si tú me motivas y acompañas saldré lleno de confianza y valor para iniciar mis actividades y al terminar mi labor llegaré a casa y veré el signo visible de tu presencia con amor y te diré gracias Padre del cielo por cuidarme en el regalo de este día que me has dado. Amén</p>
-                            </article>
-
-                            <!-- ORACIÓN 6 -->
-                            <article class="prayer-oval-card">
-                                <h2>MI MIRADA TE BUSCA</h2>
-                                <p>Ya desperté pero me levanto de malas, en vez de bendecirte Dios Padre mío me quejo, en vez de agradecerte que estás conmigo inicio mi día pensando ya se me hizo tarde, por eso no tengo tiempo para ti, siendo honesto no te quiero dedicar ni un pequeño momento de oración, pero que tal si primero te buscara a ti mi Padre del cielo, tú después todo me darías por añadidura, por eso desde hoy te invocaré ya que mi corazón te siente, mi mirada te busca y mi alma clama “Abbá” necesito tu ayuda, que malo he sido contigo he despertado cuando muchos otros no lo hicieron, tengo preocupaciones pero eso demuestra que me has dado personas que me importan, que para mí son valiosas, por favor cúbreme con tu presencia para cumplir con mis labores de este día y que tu mano divina proteja a los que mi corazón tú sabes que ama. Amén</p>
-                            </article>
-
-                            <!-- ORACIÓN 7 -->
-                            <article class="prayer-oval-card">
-                                <h2>UN CIELO DE LUZ</h2>
-                                <p>Escucho todos los días una dulce voz por las mañanas que me dice: levántate y brilla, que ha llegado tu luz y la Gloria de Yahvé amaneció sobre ti. Mientras las tinieblas cubrían la tierra y los pueblos estaban en la noche, sobre ti se levantó Yahvé y sobre ti apareció su Gloria.</p>
-                                <p>Por eso digo: Padre de los cielos que tus hijos amados todos los pueblos se dirijan hacia tu luz, al resplandor de tu aurora.</p>
-                                <p>Levanto los ojos a mí alrededor y te contemplo en un cielo de luz, por eso me pongo radiante y palpita mi corazón muy emocionado, se me estremece y se me ensancha, porque ya no tengo necesidad del sol para que alumbre mi día, ni de la luna para la noche. Porque Yahvé Padre celeste eres mi luz eterna y mi esplendor, el sol no se pondrá jamás y la luna no desaparecerá más, porque Yahvé serás mi luz perpetúa en este lugar santo la casa donde tú resides. Amén</p>
-                            </article>
-
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ========================================== -->
-    <!-- VISTA 4: HORAS SANTAS                      -->
-    <!-- ========================================== -->
-    <section id="vista-horas-santas" class="section-view">
-        <div class="section-banner" style="background-image: url('horas-santas.jpg');">
-            <div class="section-banner-content">
-                <h1>Horas Santas</h1>
-                <p>Formato exclusivo para Dios Padre</p>
-            </div>
-        </div>
-        <div class="article-container">
-            <button onclick="mostrarVista('inicio')" class="back-btn"><i class="fa fa-arrow-left"></i> Volver al Inicio</button>
-            <!-- Aquí puedes agregar el contenido de Horas Santas -->
-        </div>
-    </section>
-
-    <!-- ========================================== -->
-    <!-- VISTA 5: CANTOS                            -->
-    <!-- ========================================== -->
-    <section id="vista-cantos" class="section-view">
-        <div class="section-banner" style="background-image: url('cantos.jpg');">
-            <div class="section-banner-content">
-                <h1>Cantos</h1>
-                <p>Alabanza y Glorificación</p>
-            </div>
-        </div>
-        <div class="article-container">
-            <button onclick="mostrarVista('inicio')" class="back-btn"><i class="fa fa-arrow-left"></i> Volver al Inicio</button>
-            <!-- Aquí puedes agregar el contenido de Cantos -->
-        </div>
-    </section>
-
-    <!-- ========================================== -->
-    <!-- VISTA 6: ROSARIO                           -->
-    <!-- ========================================== -->
-    <section id="vista-rosario" class="section-view">
-        <div class="section-banner" style="background-image: url('rosario.jpeg');">
-            <div class="section-banner-content">
-                <h1>Rosario</h1>
-                <p>Guía de Recitación.</p>
-            </div>
-        </div>
-        <div class="article-container">
-            <button onclick="mostrarVista('inicio')" class="back-btn"><i class="fa fa-arrow-left"></i> Volver al Inicio</button>
-            <!-- Aquí puedes agregar el contenido de Rosario -->
-        </div>
-    </section>
-
-    <!-- PIE DE PÁGINA (FOOTER) -->
-    <footer>
-        <div class="copyright">
-            © 2026. Dios Padre.
-        </div>
-
-        <div class="social-container">
-            <span>Síguenos en:</span>
-            <a href="https://youtube.com/@diospadre-soy-yo?si=RmNq2xoDpDnk9uEl" target="_blank" class="social-link">
-                <i class="fab fa-youtube"></i> Dios Padre
-            </a>
-            <a href="https://www.facebook.com/share/19pRTYAUc1/" target="_blank" class="social-link">
-                <i class="fab fa-facebook"></i> Dios Padre
-            </a>
-        </div>
-    </footer>
-
-    <!-- SCRIPT PARA CAMBIAR ENTRE APARTADOS Y PESTAÑAS -->
-    <script>
-        function mostrarVista(seccion) {
-            // Ocultar todas las vistas
-            const vistas = document.querySelectorAll('.section-view');
-            vistas.forEach(vista => vista.classList.remove('active'));
-
-            // Mostrar la vista seleccionada
-            const vistaActiva = document.getElementById('vista-' + seccion);
-            if (vistaActiva) {
-                vistaActiva.classList.add('active');
-            }
-
-            // Actualizar estado activo en el menú superior
-            const enlaces = document.querySelectorAll('.nav-links a');
-            enlaces.forEach(enlace => enlace.classList.remove('active-link'));
-            
-            const enlaceActivo = document.getElementById('nav-' + seccion);
-            if (enlaceActivo) {
-                enlaceActivo.classList.add('active-link');
-            }
-
-            // Subir al inicio de la pantalla suavemente
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        }
-
-        function cambiarPestanaOracion(evento, idPestana) {
-            // Ocultar todos los contenidos de pestañas de oración
-            const contenidos = document.querySelectorAll('#vista-oraciones .tab-content');
-            contenidos.forEach(c => c.classList.remove('active'));
-
-            // Desactivar botones de pestaña
-            const botones = document.querySelectorAll('#vista-oraciones .tab-btn');
-            botones.forEach(b => b.classList.remove('active'));
-
-            // Activar pestaña seleccionada
-            const pestanaActiva = document.getElementById(idPestana);
-            if (pestanaActiva) {
-                pestanaActiva.classList.add('active');
-            }
-            evento.currentTarget.classList.add('active');
-        }
-    </script>
-
-</body>
-</html>
+                        <button onclick="mostrarVista('
