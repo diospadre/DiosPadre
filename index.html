@@ -1379,6 +1379,7 @@ Y a mi hogar regresaré con bien. Amén</p>
                 <!-- PESTAÑAS DE HORAS SANTAS -->
                 <div class="tabs-header">
                     <button class="tab-btn active" onclick="cambiarPestana(event, 'vista-horas-santas', 'tab-adviento-1')">ADVIENTO 1</button>
+                    <button class="tab-btn" onclick="cambiarPestana(event, 'vista-horas-santas', 'tab-navidad')">NAVIDAD</button>
                 </div>
 
                 <!-- CONTENEDOR DE LA PESTAÑA ACTIVA -->
@@ -1411,6 +1412,41 @@ Y a mi hogar regresaré con bien. Amén</p>
                                         <i class="fa fa-up-right-from-square"></i> Abrir PDF
                                     </a>
                                     <a href="hora-santa-adviento-1.pdf" download="Hora-Santa-Adviento-1.pdf" class="pdf-pill-btn gold">
+                                        <i class="fa fa-download"></i> Descargar
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- CONTENIDO PESTAÑA: NAVIDAD (SOLO PDF) -->
+                    <div id="tab-navidad" class="tab-content">
+                        
+                        <div class="hora-santa-toolbar">
+                            <span>Hora Santa a Dios Padre — Navidad</span>
+                            <div class="prayer-card-actions">
+                                <button onclick="compartirHoraSantaPDF('Hora Santa a Dios Padre - Navidad', 'hora-santa-navidad.pdf')" class="action-circle-btn" title="Compartir Hora Santa">
+                                    <i class="fa fa-share-nodes"></i>
+                                </button>
+                                <a href="hora-santa-navidad.pdf" download="Hora-Santa-Navidad.pdf" class="action-circle-btn" title="Descargar PDF">
+                                    <i class="fa fa-download"></i>
+                                </a>
+                                <a href="hora-santa-navidad.pdf" target="_blank" class="action-circle-btn" title="Abrir PDF completo para imprimir">
+                                    <i class="fa fa-print"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="pdf-viewer-box">
+                            <iframe src="hora-santa-navidad.pdf" title="Hora Santa a Dios Padre - Navidad"></iframe>
+                            <div class="pdf-mobile-fallback">
+                                <span>¿Estás en celular o no se visualiza el documento?</span>
+                                <div class="pdf-mobile-actions">
+                                    <a href="hora-santa-navidad.pdf" target="_blank" class="pdf-pill-btn">
+                                        <i class="fa fa-up-right-from-square"></i> Abrir PDF
+                                    </a>
+                                    <a href="hora-santa-navidad.pdf" download="Hora-Santa-Navidad.pdf" class="pdf-pill-btn gold">
                                         <i class="fa fa-download"></i> Descargar
                                     </a>
                                 </div>
