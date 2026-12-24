@@ -632,7 +632,7 @@
             text-align: left !important;
         }
 
-        /* Barra y Visor Integrado de PDF para Horas Santas */
+        /* --- BARRA Y TARJETA DE VISTA PREVIA PARA HORAS SANTAS --- */
         .hora-santa-toolbar {
             display: flex;
             align-items: center;
@@ -643,7 +643,7 @@
             border: 1px solid var(--color-secundario-1);
             border-radius: 12px;
             padding: 0.85rem 1.2rem;
-            margin-bottom: 1.2rem;
+            margin-bottom: 1.4rem;
         }
 
         .hora-santa-toolbar span {
@@ -652,62 +652,85 @@
             font-size: 0.95rem;
         }
 
-        .pdf-viewer-box {
+        .pdf-preview-card {
             width: 100%;
-            border-radius: 14px;
+            max-width: 680px;
+            margin: 0 auto;
+            border-radius: 16px;
             overflow: hidden;
             border: 2px solid var(--color-secundario-2);
-            background-color: #f4f8fc;
-            box-shadow: 0 4px 15px rgba(37, 74, 110, 0.08);
-        }
-
-        .pdf-viewer-box iframe {
-            width: 100%;
-            height: 78vh;
-            min-height: 550px;
-            border: none;
-            display: block;
-        }
-
-        .pdf-mobile-fallback {
-            padding: 1rem 1.2rem;
             background-color: #ffffff;
-            border-top: 1px solid #e0e6ed;
+            box-shadow: 0 6px 20px rgba(37, 74, 110, 0.1);
+            text-align: center;
+        }
+
+        .pdf-preview-link {
+            display: block;
+            overflow: hidden;
+            background-color: #f4f8fc;
+        }
+
+        .pdf-preview-img {
+            width: 100%;
+            height: auto;
+            max-height: 520px;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+            transition: transform 0.35s ease;
+        }
+
+        .pdf-preview-link:hover .pdf-preview-img {
+            transform: scale(1.03);
+        }
+
+        .pdf-preview-footer {
+            padding: 1.4rem 1.5rem;
+            background-color: #ffffff;
+            border-top: 2px solid var(--color-secundario-2);
             display: flex;
+            flex-direction: column;
             align-items: center;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            gap: 0.8rem;
-            font-size: 0.86rem;
+            gap: 0.9rem;
+        }
+
+        .pdf-preview-footer p {
             color: #444;
+            font-size: 0.93rem;
+            margin: 0;
         }
 
-        .pdf-mobile-actions {
+        .pdf-preview-actions {
             display: flex;
-            gap: 0.6rem;
             flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.8rem;
         }
 
-        .pdf-pill-btn {
+        .pdf-main-btn {
             display: inline-flex;
             align-items: center;
-            gap: 6px;
+            gap: 8px;
             background-color: var(--color-primario-1);
             color: #ffffff;
             text-decoration: none;
-            padding: 0.45rem 0.95rem;
-            border-radius: 20px;
-            font-size: 0.82rem;
+            padding: 0.7rem 1.5rem;
+            border-radius: 25px;
+            font-family: 'Georgia', serif;
+            font-size: 0.9rem;
             font-weight: bold;
-            transition: background 0.25s;
+            transition: background 0.25s, transform 0.2s;
+            box-shadow: 0 3px 8px rgba(37, 74, 110, 0.2);
         }
 
-        .pdf-pill-btn.gold {
+        .pdf-main-btn.gold {
             background-color: var(--color-primario-2);
+            box-shadow: 0 3px 8px rgba(167, 128, 45, 0.25);
         }
 
-        .pdf-pill-btn:hover {
-            opacity: 0.9;
+        .pdf-main-btn:hover {
+            transform: translateY(-2px);
+            opacity: 0.92;
         }
 
         /* --- PIE DE PÁGINA (FOOTER) --- */
@@ -987,9 +1010,8 @@
                 font-size: 1.05rem;
             }
 
-            .pdf-viewer-box iframe {
-                height: 65vh;
-                min-height: 420px;
+            .pdf-preview-footer {
+                padding: 1.1rem;
             }
 
             footer {
@@ -1385,7 +1407,7 @@ Y a mi hogar regresaré con bien. Amén</p>
                 <!-- CONTENEDOR DE LA PESTAÑA ACTIVA -->
                 <div class="tab-body-panel">
                     
-                    <!-- CONTENIDO PESTAÑA: ADVIENTO 1 (SOLO PDF) -->
+                    <!-- CONTENIDO PESTAÑA: ADVIENTO 1 (IMAGEN PREVIA + PDF) -->
                     <div id="tab-adviento-1" class="tab-content active">
                         
                         <div class="hora-santa-toolbar">
@@ -1403,16 +1425,18 @@ Y a mi hogar regresaré con bien. Amén</p>
                             </div>
                         </div>
 
-                        <div class="pdf-viewer-box">
-                            <iframe src="hora-santa-adviento-1.pdf" title="Hora Santa a Dios Padre - Adviento 1"></iframe>
-                            <div class="pdf-mobile-fallback">
-                                <span>¿Estás en celular o no se visualiza el documento?</span>
-                                <div class="pdf-mobile-actions">
-                                    <a href="hora-santa-adviento-1.pdf" target="_blank" class="pdf-pill-btn">
-                                        <i class="fa fa-up-right-from-square"></i> Abrir PDF
+                        <div class="pdf-preview-card">
+                            <a href="hora-santa-adviento-1.pdf" target="_blank" class="pdf-preview-link" title="Clic para abrir el PDF completo">
+                                <img src="preview-adviento-1.jpg" alt="Vista previa Hora Santa Adviento 1" class="pdf-preview-img">
+                            </a>
+                            <div class="pdf-preview-footer">
+                                <p>Toca el botón para visualizar el folleto completo en PDF o descargarlo para imprimir.</p>
+                                <div class="pdf-preview-actions">
+                                    <a href="hora-santa-adviento-1.pdf" target="_blank" class="pdf-main-btn">
+                                        <i class="fa fa-up-right-from-square"></i> Abrir PDF completo
                                     </a>
-                                    <a href="hora-santa-adviento-1.pdf" download="Hora-Santa-Adviento-1.pdf" class="pdf-pill-btn gold">
-                                        <i class="fa fa-download"></i> Descargar
+                                    <a href="hora-santa-adviento-1.pdf" download="Hora-Santa-Adviento-1.pdf" class="pdf-main-btn gold">
+                                        <i class="fa fa-download"></i> Descargar PDF
                                     </a>
                                 </div>
                             </div>
@@ -1420,7 +1444,7 @@ Y a mi hogar regresaré con bien. Amén</p>
 
                     </div>
 
-                    <!-- CONTENIDO PESTAÑA: NAVIDAD (SOLO PDF) -->
+                    <!-- CONTENIDO PESTAÑA: NAVIDAD (IMAGEN PREVIA + PDF) -->
                     <div id="tab-navidad" class="tab-content">
                         
                         <div class="hora-santa-toolbar">
@@ -1438,16 +1462,18 @@ Y a mi hogar regresaré con bien. Amén</p>
                             </div>
                         </div>
 
-                        <div class="pdf-viewer-box">
-                            <iframe src="hora-santa-navidad.pdf" title="Hora Santa a Dios Padre - Navidad"></iframe>
-                            <div class="pdf-mobile-fallback">
-                                <span>¿Estás en celular o no se visualiza el documento?</span>
-                                <div class="pdf-mobile-actions">
-                                    <a href="hora-santa-navidad.pdf" target="_blank" class="pdf-pill-btn">
-                                        <i class="fa fa-up-right-from-square"></i> Abrir PDF
+                        <div class="pdf-preview-card">
+                            <a href="hora-santa-navidad.pdf" target="_blank" class="pdf-preview-link" title="Clic para abrir el PDF completo">
+                                <img src="preview-navidad.jpg" alt="Vista previa Hora Santa Navidad" class="pdf-preview-img">
+                            </a>
+                            <div class="pdf-preview-footer">
+                                <p>Toca el botón para visualizar el folleto completo en PDF o descargarlo para imprimir.</p>
+                                <div class="pdf-preview-actions">
+                                    <a href="hora-santa-navidad.pdf" target="_blank" class="pdf-main-btn">
+                                        <i class="fa fa-up-right-from-square"></i> Abrir PDF completo
                                     </a>
-                                    <a href="hora-santa-navidad.pdf" download="Hora-Santa-Navidad.pdf" class="pdf-pill-btn gold">
-                                        <i class="fa fa-download"></i> Descargar
+                                    <a href="hora-santa-navidad.pdf" download="Hora-Santa-Navidad.pdf" class="pdf-main-btn gold">
+                                        <i class="fa fa-download"></i> Descargar PDF
                                     </a>
                                 </div>
                             </div>
@@ -1627,38 +1653,4 @@ Y a mi hogar regresaré con bien. Amén</p>
             const titulo = tarjeta.querySelector('h2').innerText;
             const cuerpoHTML = tarjeta.querySelector('.prayer-body-content').innerHTML;
 
-            document.getElementById('pdf-subtitulo-seccion').innerText = "Teología Básica de Dios Padre — " + categoria;
-            document.getElementById('pdf-titulo-oracion').innerText = titulo;
-            document.getElementById('pdf-cuerpo-oracion').innerHTML = cuerpoHTML;
-
-            const tituloOriginal = document.title;
-            document.title = titulo + " - Dios Padre";
-            window.print();
-            document.title = tituloOriginal;
-        }
-
-        /* --- COMPARTIR HORA SANTA (PDF ORIGINAL) --- */
-        async function compartirHoraSantaPDF(tituloHoraSanta, archivoPDF) {
-            const urlBase = "https://diospadre.github.io/DiosPadre/";
-            const urlPDF = urlBase + archivoPDF;
-            const mensaje = `${tituloHoraSanta} — Dios Padre\n\nDescarga o lee la Hora Santa completa aquí: ${urlPDF}`;
-
-            if (navigator.share) {
-                try {
-                    await navigator.share({
-                        title: `${tituloHoraSanta} - Dios Padre`,
-                        text: mensaje,
-                        url: urlPDF
-                    });
-                } catch (err) {
-                    // El usuario canceló el menú
-                }
-            } else if (navigator.clipboard) {
-                await navigator.clipboard.writeText(mensaje);
-                alert("¡Enlace de la Hora Santa copiado al portapapeles!");
-            }
-        }
-    </script>
-
-</body>
-</html>
+            document.getElementById('pdf-subtitulo-seccion').innerText = "Teología Básica de Dios Padre — " + categoria
